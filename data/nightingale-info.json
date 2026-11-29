@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-11-29T14:17:04+09:00",
+  "updatedAt": "2026-11-29T19:17:04+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-11-29",
+      "tag": "YouTube",
+      "title": "#33「デス脚本」【ナイチンゲールダンスのもうきてるラジオ】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=Gy3ZlWYODaE",
+      "channelName": "文化シヤッターpresentsナイチンゲールダンスのもうきてるラジオ【CBCラジオ】",
+      "media": "CBCラジオ"
+    },
     {
       "date": "2026-11-29",
       "tag": "公演情報",
