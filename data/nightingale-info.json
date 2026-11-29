@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:07:22+09:00",
+  "updatedAt": "2026-11-29T14:12:08+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -5749,6 +5749,19 @@
       "url": "https://dotonbori.yoshimoto.co.jp/schedule/?id=24631"
     },
     {
+      "id": "ticket_push_reminder|start|第14回ショトコント世界一選手権|fanyidメンバ抽選先行|202611301100",
+      "title": "第14回ショートコント世界一選手権",
+      "ticketKind": "抽選販売",
+      "ticketLabel": "FANY IDメンバー抽選先行",
+      "reminderType": "start",
+      "reminderLabel": "発売開始時刻",
+      "notifyAt": "2026-11-30T11:00:00+09:00",
+      "targetAt": "2026-11-30T11:00:00+09:00",
+      "startAt": "2026-11-30T11:00:00+09:00",
+      "endAt": "2026-12-02T11:00:00+09:00",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%AC14%E5%9B%9E%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%B3%E3%83%B3%E3%83%88%E4%B8%96%E7%95%8C%E4%B8%80%E9%81%B8%E6%89%8B%E6%A8%A9&from=2027-01-06&to=2027-01-06&prefectures=0&genre=0&search_type=form"
+    },
+    {
       "id": "ticket_push_reminder|end|中野なかるてぃんのイントロクイズネオ|先行受付|202612021100",
       "title": "中野なかるてぃんのイントロクイズ ネオ",
       "ticketKind": "抽選販売",
@@ -5760,6 +5773,32 @@
       "startAt": "2026-11-30T11:00:00+09:00",
       "endAt": "2026-12-02T11:00:00+09:00",
       "url": "https://dotonbori.yoshimoto.co.jp/schedule/?id=24631"
+    },
+    {
+      "id": "ticket_push_reminder|end|第14回ショトコント世界一選手権|fanyidメンバ抽選先行|202612021100",
+      "title": "第14回ショートコント世界一選手権",
+      "ticketKind": "抽選販売",
+      "ticketLabel": "FANY IDメンバー抽選先行",
+      "reminderType": "end",
+      "reminderLabel": "受付終了30分前",
+      "notifyAt": "2026-12-02T10:30:00+09:00",
+      "targetAt": "2026-12-02T11:00:00+09:00",
+      "startAt": "2026-11-30T11:00:00+09:00",
+      "endAt": "2026-12-02T11:00:00+09:00",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%AC14%E5%9B%9E%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%B3%E3%83%B3%E3%83%88%E4%B8%96%E7%95%8C%E4%B8%80%E9%81%B8%E6%89%8B%E6%A8%A9&from=2027-01-06&to=2027-01-06&prefectures=0&genre=0&search_type=form"
+    },
+    {
+      "id": "ticket_push_reminder|start|第14回ショトコント世界一選手権|一般販売|202612041000",
+      "title": "第14回ショートコント世界一選手権",
+      "ticketKind": "一般販売",
+      "ticketLabel": "一般販売",
+      "reminderType": "start",
+      "reminderLabel": "発売開始30分前",
+      "notifyAt": "2026-12-04T09:30:00+09:00",
+      "targetAt": "2026-12-04T10:00:00+09:00",
+      "startAt": "2026-12-04T10:00:00+09:00",
+      "endAt": "",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%AC14%E5%9B%9E%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%B3%E3%83%B3%E3%83%88%E4%B8%96%E7%95%8C%E4%B8%80%E9%81%B8%E6%89%8B%E6%A8%A9&from=2027-01-06&to=2027-01-06&prefectures=0&genre=0&search_type=form"
     },
     {
       "id": "ticket_push_reminder|start|bentendodirect4|一般販売|202612051000",
