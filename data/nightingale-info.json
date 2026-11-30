@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-11-30T10:02:28+09:00",
+  "updatedAt": "2026-11-30T10:07:03+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-11-30",
+      "tag": "公演情報",
+      "title": "大宮占い部屋～中野なかるてぃんの2027年を占おう～",
+      "comment": "※中野さんのみ出演",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E5%A4%A7%E5%AE%AE%E5%8D%A0%E3%81%84%E9%83%A8%E5%B1%8B%EF%BD%9E%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E3%81%AE2027%E5%B9%B4%E3%82%92%E5%8D%A0%E3%81%8A%E3%81%86%EF%BD%9E&from=2026-12-13&to=2026-12-13&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2026-12-13",
+      "day": "日",
+      "openTime": "16:15",
+      "startTime": "16:30",
+      "place": "大宮ラクーンよしもと劇場（埼玉県）",
+      "ticketSales": [
+        {
+          "type": "一般販売",
+          "label": "一般発売",
+          "startAt": "2026-12-01T10:00:00+09:00",
+          "endAt": "2026-12-13T14:30:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E5%A4%A7%E5%AE%AE%E5%8D%A0%E3%81%84%E9%83%A8%E5%B1%8B%EF%BD%9E%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E3%81%AE2027%E5%B9%B4%E3%82%92%E5%8D%A0%E3%81%8A%E3%81%86%EF%BD%9E&from=2026-12-13&to=2026-12-13&prefectures=0&genre=0&search_type=form"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "tag": "Instagram",
@@ -4204,6 +4225,37 @@
     {
       "date": "2026-12-13",
       "day": "日",
+      "startTime": "16:30",
+      "endTime": "",
+      "tag": "公演情報",
+      "title": "大宮占い部屋～中野なかるてぃんの2027年を占おう～",
+      "comment": "※中野さんのみ出演",
+      "place": "大宮ラクーンよしもと劇場（埼玉県）",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E5%A4%A7%E5%AE%AE%E5%8D%A0%E3%81%84%E9%83%A8%E5%B1%8B%EF%BD%9E%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E3%81%AE2027%E5%B9%B4%E3%82%92%E5%8D%A0%E3%81%8A%E3%81%86%EF%BD%9E&from=2026-12-13&to=2026-12-13&prefectures=0&genre=0&search_type=form",
+      "openTime": "16:15",
+      "ticketSales": [
+        {
+          "type": "一般販売",
+          "label": "一般発売",
+          "startAt": "2026-12-01T10:00:00+09:00",
+          "endAt": "2026-12-13T14:30:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E5%A4%A7%E5%AE%AE%E5%8D%A0%E3%81%84%E9%83%A8%E5%B1%8B%EF%BD%9E%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E3%81%AE2027%E5%B9%B4%E3%82%92%E5%8D%A0%E3%81%8A%E3%81%86%EF%BD%9E&from=2026-12-13&to=2026-12-13&prefectures=0&genre=0&search_type=form"
+        }
+      ],
+      "links": [
+        {
+          "title": "FANYチケット",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96&from=2026-10-10&to=2026-10-10&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "title": "FANY Online Ticket",
+          "url": "https://online-ticket.yoshimoto.co.jp/products/%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96-10-10-21-00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "day": "日",
       "startTime": "18:00",
       "endTime": "19:00",
       "tag": "テレビ",
@@ -4594,16 +4646,6 @@
           "startAt": "2026-12-04T10:00:00+09:00",
           "endAt": "",
           "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%AC14%E5%9B%9E%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%B3%E3%83%B3%E3%83%88%E4%B8%96%E7%95%8C%E4%B8%80%E9%81%B8%E6%89%8B%E6%A8%A9&from=2027-01-06&to=2027-01-06&prefectures=0&genre=0&search_type=form"
-        }
-      ],
-      "links": [
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96&from=2026-10-10&to=2026-10-10&prefectures=0&genre=0&search_type=form"
-        },
-        {
-          "title": "FANY Online Ticket",
-          "url": "https://online-ticket.yoshimoto.co.jp/products/%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96-10-10-21-00"
         }
       ]
     },
