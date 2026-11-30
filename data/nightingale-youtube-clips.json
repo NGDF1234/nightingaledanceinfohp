@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:07:20+09:00",
+  "updatedAt": "2026-11-30T18:42:20+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -21,6 +21,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|3pGIIOjCdgY",
+      "videoId": "3pGIIOjCdgY",
+      "kind": "video",
+      "channelName": "ヤスチャンネル",
+      "channelType": "yasu_personal",
+      "channelUrl": "https://www.youtube.com/@vlog-ju3mn",
+      "channelId": "UC2sTd5vefWLrDsm6U99a0vg",
+      "title": "？",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=3pGIIOjCdgY",
+      "viewCount": 92,
+      "durationSeconds": 5,
+      "duration": "0:05",
+      "uploadDate": "2026-11-30",
+      "firstSeenAt": "2026-11-30T18:42:20+09:00",
+      "lastStatsUpdatedAt": "2026-11-30T18:42:20+09:00"
+    },
     {
       "id": "youtube|cPpPbJcpW5M",
       "videoId": "cPpPbJcpW5M",
