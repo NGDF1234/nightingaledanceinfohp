@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-11-30T18:42:20+09:00",
+  "updatedAt": "2026-11-30T20:42:22+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-11-30",
+      "tag": "YouTube",
+      "title": "散歩】中野なかるてぃんが教える中野 youtu.be/1nCt9bKEKdo pic.x.com/ywqnDhRdMX",
+      "comment": "【散歩】中野なかるてぃんが教える中野 youtu.be/1nCt9bKEKdo",
+      "url": "https://www.youtube.com/watch?v=1nCt9bKEKdo",
+      "channelName": "ヤス",
+      "links": [
+        {
+          "title": "YouTube",
+          "url": "https://youtu.be/1nCt9bKEKdo"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "tag": "YouTube",
