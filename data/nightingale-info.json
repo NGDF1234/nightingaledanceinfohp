@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-30T21:17:13+09:00",
+  "updatedAt": "2026-11-30T21:22:02+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
       "date": "2026-11-30",
       "tag": "YouTube",
       "title": "散歩】中野なかるてぃんが教える中野 youtu.be/1nCt9bKEKdo pic.x.com/ywqnDhRdMX",
-      "comment": "【散歩】中野なかるてぃんが教える中野 youtu.be/1nCt9bKEKdo",
+      "comment": "【散歩】中野なかるてぃんが教える中野",
       "url": "https://www.youtube.com/watch?v=1nCt9bKEKdo",
       "channelName": "ヤス",
       "links": [
@@ -460,6 +460,35 @@
       "comment": "",
       "url": "https://www.youtube.com/watch?v=AXr78S7JREM",
       "channelName": "ナイチンゲールダンスチャンネル"
+    },
+    {
+      "date": "2026-11-15",
+      "tag": "公演情報",
+      "title": "よしもとお笑いレストラン",
+      "comment": "※中野さんのみ出演",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%81%8A%E7%AC%91%E3%81%84%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3&from=2027-01-10&to=2027-01-10&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2027-01-10",
+      "day": "日",
+      "openTime": "11:30",
+      "startTime": "12:00",
+      "endTime": "14:00",
+      "place": "よしもと道頓堀シアター",
+      "ticketSales": [
+        {
+          "type": "抽選販売",
+          "label": "先行受付",
+          "startAt": "2026-11-30T11:00:00+09:00",
+          "endAt": "2026-12-02T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%81%8A%E7%AC%91%E3%81%84%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3&from=2027-01-10&to=2027-01-10&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "一般販売",
+          "label": "一般販売",
+          "startAt": "2026-12-05T10:00:00+09:00",
+          "endAt": "",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%81%8A%E7%AC%91%E3%81%84%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3&from=2027-01-10&to=2027-01-10&prefectures=0&genre=0&search_type=form"
+        }
+      ]
     },
     {
       "date": "2026-11-15",
@@ -4270,16 +4299,6 @@
           "endAt": "2026-12-13T14:30:00+09:00",
           "url": "https://ticket.fany.lol/search/event?keywords=%E5%A4%A7%E5%AE%AE%E5%8D%A0%E3%81%84%E9%83%A8%E5%B1%8B%EF%BD%9E%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E3%81%AE2027%E5%B9%B4%E3%82%92%E5%8D%A0%E3%81%8A%E3%81%86%EF%BD%9E&from=2026-12-13&to=2026-12-13&prefectures=0&genre=0&search_type=form"
         }
-      ],
-      "links": [
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96&from=2026-10-10&to=2026-10-10&prefectures=0&genre=0&search_type=form"
-        },
-        {
-          "title": "FANY Online Ticket",
-          "url": "https://online-ticket.yoshimoto.co.jp/products/%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96-10-10-21-00"
-        }
       ]
     },
     {
@@ -4721,6 +4740,44 @@
       "comment": "※ヤスさんのみ出演",
       "place": "BSよしもと 265ch",
       "url": "https://bsy.co.jp/timetable"
+    },
+    {
+      "date": "2027-01-10",
+      "day": "日",
+      "startTime": "12:00",
+      "endTime": "14:00",
+      "tag": "公演情報",
+      "title": "よしもとお笑いレストラン",
+      "comment": "※中野さんのみ出演",
+      "place": "よしもと道頓堀シアター",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%81%8A%E7%AC%91%E3%81%84%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3&from=2027-01-10&to=2027-01-10&prefectures=0&genre=0&search_type=form",
+      "openTime": "11:30",
+      "ticketSales": [
+        {
+          "type": "抽選販売",
+          "label": "先行受付",
+          "startAt": "2026-11-30T11:00:00+09:00",
+          "endAt": "2026-12-02T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%81%8A%E7%AC%91%E3%81%84%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3&from=2027-01-10&to=2027-01-10&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "一般販売",
+          "label": "一般販売",
+          "startAt": "2026-12-05T10:00:00+09:00",
+          "endAt": "",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%81%8A%E7%AC%91%E3%81%84%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3&from=2027-01-10&to=2027-01-10&prefectures=0&genre=0&search_type=form"
+        }
+      ],
+      "links": [
+        {
+          "title": "FANYチケット",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96&from=2026-10-10&to=2026-10-10&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "title": "FANY Online Ticket",
+          "url": "https://online-ticket.yoshimoto.co.jp/products/%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96-10-10-21-00"
+        }
+      ]
     },
     {
       "date": "2027-01-10",
