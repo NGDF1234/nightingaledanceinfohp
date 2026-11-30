@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:42:20+09:00",
+  "updatedAt": "2026-12-01T01:47:07+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -38,6 +38,24 @@
       "uploadDate": "2026-11-30",
       "firstSeenAt": "2026-11-30T18:42:20+09:00",
       "lastStatsUpdatedAt": "2026-11-30T18:42:20+09:00"
+    },
+    {
+      "id": "youtube|1nCt9bKEKdo",
+      "videoId": "1nCt9bKEKdo",
+      "kind": "video",
+      "channelName": "ナイチンゲールダンスチャンネル",
+      "channelType": "combo_official",
+      "channelUrl": "https://www.youtube.com/@nightingaledance",
+      "channelId": "UCK_5obaQBnlzrRnVN7G6yrA",
+      "title": "【散歩】中野なかるてぃんが教える中野",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=1nCt9bKEKdo",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-11-30",
+      "firstSeenAt": "2026-12-01T01:47:07+09:00",
+      "lastStatsUpdatedAt": ""
     },
     {
       "id": "youtube|cPpPbJcpW5M",
