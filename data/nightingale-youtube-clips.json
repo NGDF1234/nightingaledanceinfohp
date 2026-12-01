@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:47:07+09:00",
+  "updatedAt": "2026-12-01T21:37:07+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -21,6 +21,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|AGoUXpE6DsQ",
+      "videoId": "AGoUXpE6DsQ",
+      "kind": "video",
+      "channelName": "ゆっくり食べる星野",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCd8_k0XbKdRXubdDsf0QISQ",
+      "channelId": "UCd8_k0XbKdRXubdDsf0QISQ",
+      "title": "心配ダービーを無理ないペースでやってみた",
+      "comment": "※終了くんが電話出演しています。",
+      "url": "https://www.youtube.com/watch?v=AGoUXpE6DsQ",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-01",
+      "firstSeenAt": "2026-12-01T21:37:07+09:00",
+      "lastStatsUpdatedAt": ""
+    },
     {
       "id": "youtube|3pGIIOjCdgY",
       "videoId": "3pGIIOjCdgY",
