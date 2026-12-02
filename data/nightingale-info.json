@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:52:23+09:00",
+  "updatedAt": "2026-12-02T19:02:05+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -9,6 +9,24 @@
       "comment": "",
       "url": "https://www.youtube.com/watch?v=rfUZSGTN8g8",
       "channelName": "終了くんチャンネル"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "YouTube",
+      "title": "【ウニ牡蠣エビ…オリジナル海鮮丼に恋する！】開運リフレッシュバラエティ『自転車でイイとこ行ってみよう！』#トレンディエンジェルたかし #ナイチンゲールダンス中野なかるてぃん #八戸 #六戸 #リンゴ",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=lPLqKGk3fJw",
+      "channelName": "BSよしもと公式チャンネル",
+      "media": "BSよしもと"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "YouTube",
+      "title": "【ウミネコ神社で運気をあげる自転車旅！】開運リフレッシュバラエティ『自転車でイイとこ行ってみよう！』#トレンディエンジェルたかし #ナイチンゲールダンス中野なかるてぃん #八戸 #六戸 #史跡根城",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=p9mquOVUiI4",
+      "channelName": "BSよしもと公式チャンネル",
+      "media": "BSよしもと"
     },
     {
       "date": "2026-12-02",
@@ -4129,6 +4147,17 @@
           "url": "https://ticket.fany.lol/search/event?keywords=1%E4%BA%BA%E8%8A%B8&from=2026-12-05&to=2026-12-05&prefectures=0&genre=0&search_type=form"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "day": "水",
+      "startTime": "00:30",
+      "endTime": "",
+      "tag": "テレビ",
+      "title": "あちこちオードリー ※中野さんのみ出演",
+      "comment": "※中野さんのみ出演",
+      "place": "テレビ東京",
+      "url": "https://www.tv-tokyo.co.jp/achikochi_audrey/"
     },
     {
       "date": "2026-12-12",
