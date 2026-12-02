@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-02T12:52:04+09:00",
+  "updatedAt": "2026-12-02T18:52:23+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-02",
+      "tag": "YouTube",
+      "title": "【絶望】初めてのお菓子屋ワンオペで回すことになった",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=rfUZSGTN8g8",
+      "channelName": "終了くんチャンネル"
+    },
     {
       "date": "2026-12-02",
       "tag": "テレビ",
