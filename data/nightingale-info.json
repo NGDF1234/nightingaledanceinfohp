@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:17:05+09:00",
+  "updatedAt": "2026-12-03T20:22:28+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -7,8 +7,16 @@
       "tag": "YouTube",
       "title": "フリーになった芸人の11月仕事量は？",
       "comment": "",
-      "url": "https://youtu.be/zgkBrS4CHlA?si=Ii1eqnY_S-pSJF65",
+      "url": "https://www.youtube.com/watch?v=zgkBrS4CHlA",
       "channelName": "ナイチンゲールダンスチャンネル"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "YouTube",
+      "title": "【夢の共演】檜原となかるてぃんとお互いの顔褒め合いました【ママタルト】【ナイチンゲールダンス】",
+      "comment": "※中野さんが出演しています。",
+      "url": "https://youtu.be/ji4eU3-gSxE?si=Zb8FLjTA8vDhJbeb",
+      "channelName": "きむのけんすいチャンネル"
     },
     {
       "date": "2026-12-03",

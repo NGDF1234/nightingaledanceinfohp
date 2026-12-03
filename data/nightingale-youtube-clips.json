@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:17:05+09:00",
+  "updatedAt": "2026-12-03T20:22:28+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -33,10 +33,28 @@
       "comment": "",
       "url": "https://www.youtube.com/watch?v=zgkBrS4CHlA",
       "viewCount": 0,
+      "durationSeconds": 1005,
+      "duration": "16:45",
+      "uploadDate": "2026-12-03",
+      "firstSeenAt": "2026-12-03T20:17:05+09:00",
+      "lastStatsUpdatedAt": ""
+    },
+    {
+      "id": "youtube|ji4eU3-gSxE",
+      "videoId": "ji4eU3-gSxE",
+      "kind": "video",
+      "channelName": "きむのけんすいチャンネル",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCga6HlJyXIJ1gaCCCO8Tihw",
+      "channelId": "UCga6HlJyXIJ1gaCCCO8Tihw",
+      "title": "【夢の共演】檜原となかるてぃんとお互いの顔褒め合いました【ママタルト】【ナイチンゲールダンス】",
+      "comment": "※中野さんが出演しています。",
+      "url": "https://www.youtube.com/watch?v=ji4eU3-gSxE",
+      "viewCount": 0,
       "durationSeconds": 0,
       "duration": "",
       "uploadDate": "2026-12-03",
-      "firstSeenAt": "2026-12-03T20:17:05+09:00",
+      "firstSeenAt": "2026-12-03T20:22:28+09:00",
       "lastStatsUpdatedAt": ""
     },
     {
