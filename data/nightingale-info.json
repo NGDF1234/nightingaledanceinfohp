@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-03T19:57:08+09:00",
+  "updatedAt": "2026-12-03T20:17:05+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-03",
+      "tag": "YouTube",
+      "title": "フリーになった芸人の11月仕事量は？",
+      "comment": "",
+      "url": "https://youtu.be/zgkBrS4CHlA?si=Ii1eqnY_S-pSJF65",
+      "channelName": "ナイチンゲールダンスチャンネル"
+    },
     {
       "date": "2026-12-03",
       "tag": "YouTube",
