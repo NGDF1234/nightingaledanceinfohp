@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-04T10:02:10+09:00",
+  "updatedAt": "2026-12-04T17:52:23+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-04",
+      "tag": "Instagram",
+      "title": "Instagram",
+      "comment": "ストーリーズが投稿されています。 アカウント名: 中野なかるてぃん",
+      "url": "https://www.instagram.com/nakalthyn/"
+    },
     {
       "date": "2026-12-03",
       "tag": "YouTube",
