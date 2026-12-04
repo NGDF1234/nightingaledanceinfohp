@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-04T18:07:21+09:00",
+  "updatedAt": "2026-12-04T20:07:27+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-04",
+      "tag": "YouTube",
+      "title": "【労働】絶景温泉の風呂掃除した【長崎】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=4vAuwixZLZM",
+      "channelName": "終了くんチャンネル"
+    },
     {
       "date": "2026-12-04",
       "tag": "Instagram",

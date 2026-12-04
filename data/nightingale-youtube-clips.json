@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:22:28+09:00",
+  "updatedAt": "2026-12-04T20:07:27+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -21,6 +21,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|4vAuwixZLZM",
+      "videoId": "4vAuwixZLZM",
+      "kind": "video",
+      "channelName": "ヤスチャンネル",
+      "channelType": "yasu_personal",
+      "channelUrl": "https://www.youtube.com/@vlog-ju3mn",
+      "channelId": "UC2sTd5vefWLrDsm6U99a0vg",
+      "title": "【労働】絶景温泉の風呂掃除した【長崎】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=4vAuwixZLZM",
+      "viewCount": 263,
+      "durationSeconds": 1152,
+      "duration": "19:12",
+      "uploadDate": "2026-12-04",
+      "firstSeenAt": "2026-12-04T20:07:27+09:00",
+      "lastStatsUpdatedAt": "2026-12-04T20:07:27+09:00"
+    },
     {
       "id": "youtube|zgkBrS4CHlA",
       "videoId": "zgkBrS4CHlA",
