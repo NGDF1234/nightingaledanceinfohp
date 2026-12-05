@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:07:27+09:00",
+  "updatedAt": "2026-12-05T19:22:31+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -21,6 +21,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|hURdGaFow1Q",
+      "videoId": "hURdGaFow1Q",
+      "kind": "video",
+      "channelName": "ナイチンゲールダンスチャンネル",
+      "channelType": "combo_official",
+      "channelUrl": "https://www.youtube.com/@nightingaledance",
+      "channelId": "UCK_5obaQBnlzrRnVN7G6yrA",
+      "title": "【ドッキリ】壁越しメンズメイク説明をガン無視して終了くんをブチギレさせよう！【メンズメイク】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=hURdGaFow1Q",
+      "viewCount": 252,
+      "durationSeconds": 1473,
+      "duration": "24:33",
+      "uploadDate": "2026-12-05",
+      "firstSeenAt": "2026-12-05T19:22:31+09:00",
+      "lastStatsUpdatedAt": "2026-12-05T19:22:31+09:00"
+    },
     {
       "id": "youtube|4vAuwixZLZM",
       "videoId": "4vAuwixZLZM",
