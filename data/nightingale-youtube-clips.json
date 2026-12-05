@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:22:31+09:00",
+  "updatedAt": "2026-12-05T21:27:04+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -38,6 +38,24 @@
       "uploadDate": "2026-12-05",
       "firstSeenAt": "2026-12-05T19:22:31+09:00",
       "lastStatsUpdatedAt": "2026-12-05T19:22:31+09:00"
+    },
+    {
+      "id": "youtube|JlwYXNbyc8g",
+      "videoId": "JlwYXNbyc8g",
+      "kind": "video",
+      "channelName": "佐久間宣行のNOBROCK TV",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCaPJaMy0_OZlNjq7BVyTnkA",
+      "channelId": "UCaPJaMy0_OZlNjq7BVyTnkA",
+      "title": "【泣けるてぃん】操り師板倉&二瓶有加ペアで、色々あった中野なかるてぃんを元気づけよう！急に始まった川柳大会の回答でまさかの感動ラストに！？",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=JlwYXNbyc8g",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-05",
+      "firstSeenAt": "2026-12-05T21:27:04+09:00",
+      "lastStatsUpdatedAt": ""
     },
     {
       "id": "youtube|4vAuwixZLZM",
