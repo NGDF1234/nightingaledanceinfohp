@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-06T00:07:30+09:00",
+  "updatedAt": "2026-12-06T01:02:05+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-06",
+      "tag": "SNS",
+      "title": "X",
+      "comment": "あちこちオードリー ※中野さんのみ出演 あちこちオードリー ※中野さんのみ出演 2026/12/09 00:30 テレビ東京 テレビ東京 https://www.tv-tokyo.co.jp/achikochi_audrey/ https://www.tv-tokyo.co.jp/achikochi_audrey/ ※中野さんのみ出演",
+      "url": "https://www.tv-tokyo.co.jp/achikochi_audrey/",
+      "scheduleDate": "2026-12-08",
+      "day": "火",
+      "media": "テレビ東京",
+      "links": [
+        {
+          "title": "X",
+          "url": "https://x.com/AchikochiAudrey/status/2127797370150957442"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "tag": "YouTube",
@@ -90,22 +106,6 @@
       "url": "https://www.youtube.com/watch?v=p9mquOVUiI4",
       "channelName": "BSよしもと公式チャンネル",
       "media": "BSよしもと"
-    },
-    {
-      "date": "2026-12-02",
-      "tag": "テレビ",
-      "title": "あちこちオードリー",
-      "comment": "💫テレビ情報💫 📺番組名：あちこちオードリー ※中野さんのみ出演 📺媒体：テレビ東京 📅日時：2026/12/09 0時30分〜",
-      "url": "https://www.tv-tokyo.co.jp/achikochi_audrey/",
-      "media": "テレビ東京",
-      "scheduleDate": "2026-12-08",
-      "day": "火",
-      "links": [
-        {
-          "title": "X",
-          "url": "https://x.com/AchikochiAudrey/status/2127797370150957442"
-        }
-      ]
     },
     {
       "date": "2026-12-01",
