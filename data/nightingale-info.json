@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:32:26+09:00",
+  "updatedAt": "2026-12-07T00:02:09+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -5125,6 +5125,28 @@
     },
     {
       "date": "2027-05-29",
+      "day": "土",
+      "startTime": "09:25",
+      "endTime": "10:15",
+      "tag": "テレビ",
+      "title": "Vタイムズ",
+      "comment": "",
+      "place": "長崎国際テレビ（NIB）",
+      "url": "https://www.nib.jp/tv/vtimes/"
+    },
+    {
+      "date": "2027-06-05",
+      "day": "土",
+      "startTime": "00:00",
+      "endTime": "00:30",
+      "tag": "ラジオ",
+      "title": "文化シヤッターpresents ナイチンゲールダンスのもうきてるラジオ",
+      "comment": "",
+      "place": "CBCラジオ",
+      "url": "https://hicbc.com/radio/nightin/"
+    },
+    {
+      "date": "2027-06-05",
       "day": "土",
       "startTime": "09:25",
       "endTime": "10:15",
