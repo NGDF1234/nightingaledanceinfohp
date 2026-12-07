@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-08T08:02:05+09:00",
+  "updatedAt": "2026-12-08T08:12:02+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-08",
+      "tag": "テレビ",
+      "title": "さんまのお笑い向上委員会：ビスブラ原田の共演NG芸人が集結",
+      "comment": "※4:50〜中野さんの名前が出てます。",
+      "url": "https://tver.jp/episodes/ephqzb70yy",
+      "media": "フジテレビ",
+      "scheduleDate": "2026-12-05",
+      "day": "土"
+    },
     {
       "date": "2026-12-08",
       "tag": "YouTube",
