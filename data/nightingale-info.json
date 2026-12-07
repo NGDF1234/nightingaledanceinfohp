@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-08T06:02:03+09:00",
+  "updatedAt": "2026-12-08T08:02:05+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-08",
+      "tag": "YouTube",
+      "title": "ナルちゃん&サイバー LINEのトーク大解剖SP【サイバー】",
+      "comment": "※22:46〜終了くんの名前が出てます。",
+      "url": "https://youtu.be/DWqnWGbgwY0?si=HvZF5XrwU0PSbX20",
+      "channelName": "ナルちゃんch_2"
+    },
     {
       "date": "2026-12-08",
       "tag": "テレビ",
