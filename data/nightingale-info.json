@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-07T18:12:27+09:00",
+  "updatedAt": "2026-12-07T19:27:40+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-07",
+      "tag": "YouTube",
+      "title": "#34「着ぐるみ完成」【ナイチンゲールダンスのもうきてるラジオ】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=dK7YpHuSUNc",
+      "channelName": "文化シヤッターpresentsナイチンゲールダンスのもうきてるラジオ【CBCラジオ】",
+      "media": "CBCラジオ"
+    },
     {
       "date": "2026-12-07",
       "tag": "Instagram",
