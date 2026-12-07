@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:27:04+09:00",
+  "updatedAt": "2026-12-07T20:12:26+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -21,6 +21,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|e1NDM86jJTk",
+      "videoId": "e1NDM86jJTk",
+      "kind": "video",
+      "channelName": "ナイチンゲールダンスチャンネル",
+      "channelType": "combo_official",
+      "channelUrl": "https://www.youtube.com/@nightingaledance",
+      "channelId": "UCK_5obaQBnlzrRnVN7G6yrA",
+      "title": "【料理】なかるてぃんが涙するほど愛した絶品天ぷら",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=e1NDM86jJTk",
+      "viewCount": 421,
+      "durationSeconds": 1160,
+      "duration": "19:20",
+      "uploadDate": "2026-12-07",
+      "firstSeenAt": "2026-12-07T20:12:26+09:00",
+      "lastStatsUpdatedAt": "2026-12-07T20:12:26+09:00"
+    },
     {
       "id": "youtube|hURdGaFow1Q",
       "videoId": "hURdGaFow1Q",

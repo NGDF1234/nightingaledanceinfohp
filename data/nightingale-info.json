@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-07T19:27:40+09:00",
+  "updatedAt": "2026-12-07T20:12:26+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-07",
+      "tag": "YouTube",
+      "title": "【料理】なかるてぃんが涙するほど愛した絶品天ぷら",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=e1NDM86jJTk",
+      "channelName": "ナイチンゲールダンスチャンネル"
+    },
     {
       "date": "2026-12-07",
       "tag": "YouTube",
