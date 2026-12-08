@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-08T19:02:28+09:00",
+  "updatedAt": "2026-12-08T19:47:29+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-08",
+      "tag": "YouTube",
+      "title": "【絶望】8メートル超の木を伐採した【終了くん】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=mdwLqxd3k1Y",
+      "channelName": "終了くんチャンネル"
+    },
     {
       "date": "2026-12-08",
       "tag": "YouTube",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:02:28+09:00",
+  "updatedAt": "2026-12-08T19:47:29+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -21,6 +21,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|mdwLqxd3k1Y",
+      "videoId": "mdwLqxd3k1Y",
+      "kind": "video",
+      "channelName": "ヤスチャンネル",
+      "channelType": "yasu_personal",
+      "channelUrl": "https://www.youtube.com/@vlog-ju3mn",
+      "channelId": "UC2sTd5vefWLrDsm6U99a0vg",
+      "title": "【絶望】8メートル超の木を伐採した【終了くん】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=mdwLqxd3k1Y",
+      "viewCount": 80,
+      "durationSeconds": 1249,
+      "duration": "20:49",
+      "uploadDate": "2026-12-08",
+      "firstSeenAt": "2026-12-08T19:47:29+09:00",
+      "lastStatsUpdatedAt": "2026-12-08T19:47:29+09:00"
+    },
     {
       "id": "youtube|F2TWfbFSzXo",
       "videoId": "F2TWfbFSzXo",
