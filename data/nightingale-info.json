@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-09T00:02:33+09:00",
+  "updatedAt": "2026-12-09T01:02:50+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-09",
+      "tag": "SNS",
+      "title": "X",
+      "comment": "あちこちオードリー ※中野さんのみ出演 あちこちオードリー ※中野さんのみ出演 2026/12/09 00:30 テレビ東京 テレビ東京 https://www.tv-tokyo.co.jp/achikochi_audrey/ https://www.tv-tokyo.co.jp/achikochi_audrey/ ※中野さんのみ出演",
+      "url": "https://www.tv-tokyo.co.jp/achikochi_audrey/",
+      "scheduleDate": "2026-12-08",
+      "day": "火",
+      "media": "テレビ東京",
+      "links": [
+        {
+          "title": "X",
+          "url": "https://x.com/AchikochiAudrey/status/2127797370150957442"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "tag": "YouTube",
@@ -56,22 +72,6 @@
       "comment": "※22:46〜終了くんの名前が出てます。",
       "url": "https://youtu.be/DWqnWGbgwY0?si=HvZF5XrwU0PSbX20",
       "channelName": "ナルちゃんch_2"
-    },
-    {
-      "date": "2026-12-08",
-      "tag": "テレビ",
-      "title": "あちこちオードリー",
-      "comment": "💫テレビ情報💫 📺番組名：あちこちオードリー ※中野さんのみ出演 📺媒体：テレビ東京 📅日時：2026/12/09 0時30分〜",
-      "url": "https://www.tv-tokyo.co.jp/achikochi_audrey/",
-      "media": "テレビ東京",
-      "scheduleDate": "2026-12-08",
-      "day": "火",
-      "links": [
-        {
-          "title": "X",
-          "url": "https://x.com/AchikochiAudrey/status/2127797370150957442"
-        }
-      ]
     },
     {
       "date": "2026-12-07",
