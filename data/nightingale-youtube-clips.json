@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:12:26+09:00",
+  "updatedAt": "2026-12-08T19:02:28+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -21,6 +21,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|F2TWfbFSzXo",
+      "videoId": "F2TWfbFSzXo",
+      "kind": "video",
+      "channelName": "中野なかるてぃん状態",
+      "channelType": "nakano_personal",
+      "channelUrl": "https://www.youtube.com/channel/UCOAIDhwB1GIbAVl35Vj_aIQ",
+      "channelId": "UCOAIDhwB1GIbAVl35Vj_aIQ",
+      "title": "【ネタ動画】浮気してもいいからバレないでほしい話",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=F2TWfbFSzXo",
+      "viewCount": 13,
+      "durationSeconds": 470,
+      "duration": "7:50",
+      "uploadDate": "2026-12-08",
+      "firstSeenAt": "2026-12-08T19:02:28+09:00",
+      "lastStatsUpdatedAt": "2026-12-08T19:02:28+09:00"
+    },
     {
       "id": "youtube|e1NDM86jJTk",
       "videoId": "e1NDM86jJTk",

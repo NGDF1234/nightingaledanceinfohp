@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-08T14:22:04+09:00",
+  "updatedAt": "2026-12-08T19:02:28+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-08",
+      "tag": "YouTube",
+      "title": "【ネタ動画】浮気してもいいからバレないでほしい話",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=F2TWfbFSzXo",
+      "channelName": "中野なかるてぃん状態"
+    },
     {
       "date": "2026-12-08",
       "tag": "Instagram",
