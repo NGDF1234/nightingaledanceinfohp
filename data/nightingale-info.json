@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:02:02+09:00",
+  "updatedAt": "2026-12-10T06:02:04+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -12,13 +12,13 @@
     },
     {
       "date": "2026-12-10",
-      "tag": "SNS",
-      "title": "X",
-      "comment": "あちこちオードリー ※中野さんのみ出演 あちこちオードリー ※中野さんのみ出演 2026/12/09 00:30 テレビ東京 テレビ東京 https://www.tv-tokyo.co.jp/achikochi_audrey/ https://www.tv-tokyo.co.jp/achikochi_audrey/ ※中野さんのみ出演",
+      "tag": "テレビ",
+      "title": "あちこちオードリー",
+      "comment": "💫テレビ情報💫 📺番組名：あちこちオードリー ※中野さんのみ出演 📺媒体：テレビ東京 📅日時：2026/12/09 0時30分〜",
       "url": "https://tver.jp/episodes/epgxg4iow8",
+      "media": "テレビ東京",
       "scheduleDate": "2026-12-08",
       "day": "火",
-      "media": "テレビ東京",
       "links": [
         {
           "title": "X",
