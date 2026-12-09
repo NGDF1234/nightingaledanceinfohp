@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:47:08+09:00",
+  "updatedAt": "2026-12-10T01:02:04+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -9,6 +9,26 @@
       "comment": "",
       "url": "https://www.youtube.com/watch?v=GGEgtbPxp0I",
       "channelName": "終了飯"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "SNS",
+      "title": "X",
+      "comment": "あちこちオードリー ※中野さんのみ出演 あちこちオードリー ※中野さんのみ出演 2026/12/09 00:30 テレビ東京 テレビ東京 https://www.tv-tokyo.co.jp/achikochi_audrey/ https://www.tv-tokyo.co.jp/achikochi_audrey/ ※中野さんのみ出演",
+      "url": "https://tver.jp/episodes/epgxg4iow8",
+      "scheduleDate": "2026-12-08",
+      "day": "火",
+      "media": "テレビ東京",
+      "links": [
+        {
+          "title": "X",
+          "url": "https://x.com/TVTOKYO_DOUGA/status/2130332957865103564"
+        },
+        {
+          "title": "X",
+          "url": "https://x.com/AchikochiAudrey/status/2127797370150957442"
+        }
+      ]
     },
     {
       "date": "2026-12-09",
@@ -25,26 +45,6 @@
         {
           "title": "X",
           "url": "https://x.com/futtonda2013/status/2130392722204983581"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "テレビ",
-      "title": "あちこちオードリー",
-      "comment": "💫テレビ情報💫 📺番組名：あちこちオードリー ※中野さんのみ出演 📺媒体：テレビ東京 📅日時：2026/12/09 0時30分〜",
-      "url": "https://tver.jp/episodes/epgxg4iow8",
-      "media": "テレビ東京",
-      "scheduleDate": "2026-12-08",
-      "day": "火",
-      "links": [
-        {
-          "title": "X",
-          "url": "https://x.com/TVTOKYO_DOUGA/status/2130332957865103564"
-        },
-        {
-          "title": "X",
-          "url": "https://x.com/AchikochiAudrey/status/2127797370150957442"
         }
       ]
     },
