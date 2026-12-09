@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-09T06:02:02+09:00",
+  "updatedAt": "2026-12-09T12:07:04+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-09",
+      "tag": "テレビ",
+      "title": "フットンダ王決定戦2027 ワイルドカード予選会",
+      "comment": "💫テレビ情報💫 📺番組名：フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 📺媒体：中京テレビ 📅日時：2026/12/29 00:59〜01:59",
+      "url": "https://www.ctv.co.jp/futtonda/",
+      "media": "中京テレビ",
+      "scheduleDate": "2026-12-29",
+      "day": "火",
+      "startTime": "00:59",
+      "endTime": "01:59",
+      "links": [
+        {
+          "title": "X",
+          "url": "https://x.com/futtonda2013/status/2130392722204983581"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "tag": "テレビ",
@@ -4529,6 +4547,23 @@
       "comment": "",
       "place": "長崎国際テレビ（NIB）",
       "url": "https://www.nib.jp/tv/vtimes/"
+    },
+    {
+      "date": "2026-12-29",
+      "day": "火",
+      "startTime": "00:59",
+      "endTime": "01:59",
+      "tag": "SNS",
+      "title": "フットンダ王決定戦2027 ワイルドカード予選会",
+      "comment": "💫テレビ情報💫 📺番組名：フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 📺媒体：中京テレビ 📅日時：2026/12/29 00:59〜01:59",
+      "place": "中京テレビ",
+      "url": "https://www.ctv.co.jp/futtonda/",
+      "links": [
+        {
+          "title": "X",
+          "url": "https://x.com/futtonda2013/status/2130392722204983581"
+        }
+      ]
     },
     {
       "date": "2027-01-02",
