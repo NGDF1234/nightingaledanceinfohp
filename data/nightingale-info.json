@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-10T00:02:18+09:00",
+  "updatedAt": "2026-12-10T00:12:37+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-10",
+      "tag": "YouTube",
+      "title": "【終了くん】貯金ゼロが作る親子丼",
+      "comment": "",
+      "url": "https://youtu.be/GGEgtbPxp0I?si=mpVc_v8R18pBgN0q",
+      "channelName": "終了飯"
+    },
     {
       "date": "2026-12-09",
       "tag": "テレビ",
