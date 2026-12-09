@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:07:04+09:00",
+  "updatedAt": "2026-12-09T18:52:02+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -4564,6 +4564,17 @@
           "url": "https://x.com/futtonda2013/status/2130392722204983581"
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "day": "火",
+      "startTime": "00:59",
+      "endTime": "",
+      "tag": "テレビ",
+      "title": "フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演",
+      "comment": "※中野さんのみ出演",
+      "place": "中京テレビ",
+      "url": "https://www.ctv.co.jp/futtonda/"
     },
     {
       "date": "2027-01-02",
