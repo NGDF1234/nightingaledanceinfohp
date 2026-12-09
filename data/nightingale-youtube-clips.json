@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:47:29+09:00",
+  "updatedAt": "2026-12-10T00:47:08+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -18,9 +18,33 @@
       "channelType": "yasu_personal",
       "channelUrl": "https://www.youtube.com/@vlog-ju3mn",
       "channelId": "UC2sTd5vefWLrDsm6U99a0vg"
+    },
+    {
+      "channelName": "終了飯",
+      "channelType": "yasu_personal",
+      "channelUrl": "https://www.youtube.com/@endfoods",
+      "channelId": "UCNvba_ul67pfM2WdhnfjrTg"
     }
   ],
   "clips": [
+    {
+      "id": "youtube|GGEgtbPxp0I",
+      "videoId": "GGEgtbPxp0I",
+      "kind": "video",
+      "channelName": "終了飯",
+      "channelType": "yasu_personal",
+      "channelUrl": "https://www.youtube.com/@endfoods",
+      "channelId": "UCNvba_ul67pfM2WdhnfjrTg",
+      "title": "【終了くん】貯金ゼロが作る親子丼",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=GGEgtbPxp0I",
+      "viewCount": 418,
+      "durationSeconds": 1476,
+      "duration": "24:36",
+      "uploadDate": "2026-12-09",
+      "firstSeenAt": "2026-12-10T00:47:08+09:00",
+      "lastStatsUpdatedAt": "2026-12-10T00:47:08+09:00"
+    },
     {
       "id": "youtube|mdwLqxd3k1Y",
       "videoId": "mdwLqxd3k1Y",
