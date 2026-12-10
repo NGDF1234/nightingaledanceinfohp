@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:17:44+09:00",
+  "updatedAt": "2026-12-10T22:17:38+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -44,6 +44,24 @@
       "uploadDate": "2026-12-10",
       "firstSeenAt": "2026-12-10T19:17:44+09:00",
       "lastStatsUpdatedAt": "2026-12-10T19:17:44+09:00"
+    },
+    {
+      "id": "youtube|tjP6yuRpm2g",
+      "videoId": "tjP6yuRpm2g",
+      "kind": "video",
+      "channelName": "大喜る人たち〈大喜利動画〉",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCv1NhXce8pEWRscUPL4aSTQ",
+      "channelId": "UCv1NhXce8pEWRscUPL4aSTQ",
+      "title": "【大喜利】文房具みたいなうどん、どんなの？【大喜る人たち1310問目】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=tjP6yuRpm2g",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-10",
+      "firstSeenAt": "2026-12-10T22:17:38+09:00",
+      "lastStatsUpdatedAt": ""
     },
     {
       "id": "youtube|GGEgtbPxp0I",
@@ -241,6 +259,24 @@
       "duration": "",
       "uploadDate": "2026-12-01",
       "firstSeenAt": "2026-12-01T21:37:07+09:00",
+      "lastStatsUpdatedAt": ""
+    },
+    {
+      "id": "youtube|4Qt1TSpvz5o",
+      "videoId": "4Qt1TSpvz5o",
+      "kind": "video",
+      "channelName": "大喜る人たち〈大喜利動画〉",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCv1NhXce8pEWRscUPL4aSTQ",
+      "channelId": "UCv1NhXce8pEWRscUPL4aSTQ",
+      "title": "【メンバーシップ限定】大喜る人たち season39 アーカイブ（2026/11/26）",
+      "comment": "※中野さん出演 ※メンバーシップ限定",
+      "url": "https://www.youtube.com/watch?v=4Qt1TSpvz5o",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-01",
+      "firstSeenAt": "2026-12-10T22:17:38+09:00",
       "lastStatsUpdatedAt": ""
     },
     {
