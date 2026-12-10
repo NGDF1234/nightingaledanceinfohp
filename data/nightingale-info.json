@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-11T00:17:38+09:00",
+  "updatedAt": "2026-12-11T08:12:04+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-11",
+      "tag": "YouTube",
+      "title": "【東京予選】ツッコミマンへの道2026【最も面白いツッコミを決める大会】",
+      "comment": "※12:19〜中野さん出演",
+      "url": "https://youtu.be/SV570T7DxgQ?si=KK11G7Wozrfhgx1g",
+      "channelName": "粗品のロケ"
+    },
     {
       "date": "2026-12-10",
       "tag": "Instagram",

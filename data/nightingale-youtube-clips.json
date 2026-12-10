@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:17:38+09:00",
+  "updatedAt": "2026-12-11T08:12:04+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|SV570T7DxgQ",
+      "videoId": "SV570T7DxgQ",
+      "kind": "video",
+      "channelName": "粗品のロケ",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCLRl3pRdZrVuA9pGEdUxc2w",
+      "channelId": "UCLRl3pRdZrVuA9pGEdUxc2w",
+      "title": "【東京予選】ツッコミマンへの道2026【最も面白いツッコミを決める大会】",
+      "comment": "※12:19〜中野さん出演",
+      "url": "https://www.youtube.com/watch?v=SV570T7DxgQ",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-11",
+      "firstSeenAt": "2026-12-11T08:12:04+09:00",
+      "lastStatsUpdatedAt": ""
+    },
     {
       "id": "youtube|oZmHOtRf41U",
       "videoId": "oZmHOtRf41U",
