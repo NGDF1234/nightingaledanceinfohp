@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-10T14:02:53+09:00",
+  "updatedAt": "2026-12-10T16:42:04+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-10",
+      "tag": "Instagram",
+      "title": "Instagram",
+      "comment": "アカウント名: 中野なかるてぃん",
+      "url": "https://www.instagram.com/stories/nakalthyn/4048858725069362203?utm_source=ig_story_item_share&jplx=NTU4ODBibmdnMTAy"
+    },
     {
       "date": "2026-12-10",
       "tag": "公演情報",
