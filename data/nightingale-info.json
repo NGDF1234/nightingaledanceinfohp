@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-10T19:07:06+09:00",
+  "updatedAt": "2026-12-10T19:17:44+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-10",
+      "tag": "YouTube",
+      "title": "【労働】星野さんと長崎の落ち葉掃除した",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=oZmHOtRf41U",
+      "channelName": "終了くんチャンネル"
+    },
     {
       "date": "2026-12-10",
       "tag": "YouTube",
