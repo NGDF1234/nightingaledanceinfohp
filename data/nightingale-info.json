@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-11T12:07:05+09:00",
+  "updatedAt": "2026-12-11T17:27:19+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-11",
+      "tag": "YouTube",
+      "title": "#36【原田の新ギャグ！？健康的～！】ビスケットブラザーズ×バッテリィズ がっちゃんこ金曜 (2026年12月4日)",
+      "comment": "※14:48〜中野さんのお名前出てます。",
+      "url": "https://www.youtube.com/watch?v=Jbin1tIJHYs",
+      "channelName": "がっちゃんこ【ABCラジオ公式】",
+      "media": "stand.fm"
+    },
     {
       "date": "2026-12-11",
       "tag": "公演情報",
