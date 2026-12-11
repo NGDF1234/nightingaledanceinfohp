@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-11T22:07:06+09:00",
+  "updatedAt": "2026-12-11T23:22:03+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-11",
+      "tag": "YouTube",
+      "title": "【大喜利】パワースポットでやってるデスゲームで起こりそうなこと【大喜る人たち1311問目】",
+      "comment": "※中野さん出演",
+      "url": "https://youtu.be/z72BTfqbJCY?si=zLkrW8WEye0a2qQ9",
+      "channelName": "大喜る人たち〈大喜利動画〉"
+    },
     {
       "date": "2026-12-11",
       "tag": "公演情報",

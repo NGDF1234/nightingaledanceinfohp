@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:12:04+09:00",
+  "updatedAt": "2026-12-11T23:22:03+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -43,6 +43,24 @@
       "duration": "",
       "uploadDate": "2026-12-11",
       "firstSeenAt": "2026-12-11T08:12:04+09:00",
+      "lastStatsUpdatedAt": ""
+    },
+    {
+      "id": "youtube|z72BTfqbJCY",
+      "videoId": "z72BTfqbJCY",
+      "kind": "video",
+      "channelName": "大喜る人たち〈大喜利動画〉",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCv1NhXce8pEWRscUPL4aSTQ",
+      "channelId": "UCv1NhXce8pEWRscUPL4aSTQ",
+      "title": "【大喜利】パワースポットでやってるデスゲームで起こりそうなこと【大喜る人たち1311問目】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=z72BTfqbJCY",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-11",
+      "firstSeenAt": "2026-12-11T23:22:03+09:00",
       "lastStatsUpdatedAt": ""
     },
     {
