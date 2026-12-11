@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-11T17:27:19+09:00",
+  "updatedAt": "2026-12-11T22:07:06+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-11",
+      "tag": "公演情報",
+      "title": "終了くんトークイベント1",
+      "comment": "※ヤスさんのみ出演",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%B5%82%E4%BA%86%E3%81%8F%E3%82%93%E3%83%88%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%881&from=2027-01-23&to=2027-01-23&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2027-01-23",
+      "day": "土",
+      "openTime": "16:50",
+      "startTime": "17:00",
+      "place": "スタンダード会議室"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "公演情報",
+      "title": "終了くんトークイベント2",
+      "comment": "※ヤスさんのみ出演",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%B5%82%E4%BA%86%E3%81%8F%E3%82%93%E3%83%88%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%882&from=2027-01-23&to=2027-01-23&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2027-01-23",
+      "day": "土",
+      "openTime": "18:05",
+      "startTime": "18:30",
+      "place": "スタンダード会議室"
+    },
     {
       "date": "2026-12-11",
       "tag": "YouTube",
@@ -5034,6 +5058,36 @@
       "comment": "",
       "place": "長崎国際テレビ（NIB）",
       "url": "https://www.nib.jp/tv/vtimes/"
+    },
+    {
+      "date": "2027-01-23",
+      "day": "土",
+      "startTime": "17:00",
+      "endTime": "",
+      "tag": "公演情報",
+      "title": "終了くんトークイベント1",
+      "comment": "※ヤスさんのみ出演",
+      "place": "スタンダード会議室",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%B5%82%E4%BA%86%E3%81%8F%E3%82%93%E3%83%88%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%881&from=2027-01-23&to=2027-01-23&prefectures=0&genre=0&search_type=form",
+      "openTime": "16:50",
+      "links": [
+        {
+          "title": "TIGET",
+          "url": "https://tiget.net/events/545950"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "day": "土",
+      "startTime": "18:30",
+      "endTime": "",
+      "tag": "公演情報",
+      "title": "終了くんトークイベント2",
+      "comment": "※ヤスさんのみ出演",
+      "place": "スタンダード会議室",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%B5%82%E4%BA%86%E3%81%8F%E3%82%93%E3%83%88%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%882&from=2027-01-23&to=2027-01-23&prefectures=0&genre=0&search_type=form",
+      "openTime": "18:05"
     },
     {
       "date": "2027-01-24",
