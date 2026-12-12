@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-13T00:02:07+09:00",
+  "updatedAt": "2026-12-13T01:02:04+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-13",
+      "tag": "SNS",
+      "title": "X",
+      "comment": "フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 2026/12/29 00:59 中京テレビ 中京テレビ https://www.ctv.co.jp/futtonda/ https://www.ctv.co.jp/futtonda/ ※中野さんのみ出演",
+      "url": "https://www.ctv.co.jp/futtonda/",
+      "scheduleDate": "2026-12-29",
+      "day": "火",
+      "startTime": "00:59",
+      "endTime": "01:59",
+      "media": "中京テレビ",
+      "links": [
+        {
+          "title": "X",
+          "url": "https://x.com/futtonda2013/status/2130392722204983581"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "tag": "Instagram",
@@ -211,24 +229,6 @@
       ]
     },
     {
-      "date": "2026-12-09",
-      "tag": "テレビ",
-      "title": "フットンダ王決定戦2027 ワイルドカード予選会",
-      "comment": "💫テレビ情報💫 📺番組名：フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 📺媒体：中京テレビ 📅日時：2026/12/29 00:59〜01:59",
-      "url": "https://www.ctv.co.jp/futtonda/",
-      "media": "中京テレビ",
-      "scheduleDate": "2026-12-29",
-      "day": "火",
-      "startTime": "00:59",
-      "endTime": "01:59",
-      "links": [
-        {
-          "title": "X",
-          "url": "https://x.com/futtonda2013/status/2130392722204983581"
-        }
-      ]
-    },
-    {
       "date": "2026-12-08",
       "tag": "YouTube",
       "title": "【絶望】8メートル超の木を伐採した【終了くん】",
@@ -269,11 +269,11 @@
       "date": "2026-12-08",
       "tag": "テレビ",
       "title": "さんまのお笑い向上委員会：ビスブラ原田の共演NG芸人が集結",
-      "comment": "※4:50〜中野さんの名前が出てます。",
+      "comment": "※4:50〜中野さんの名前が出てます。 さんまのお笑い向上委員会：ビスブラ原田の共演NG芸人が集結 ※4:50〜中野さんの名前が出てます。 2026/12/05 フジテレビ フジテレビ https://tver.jp/episodes/ephqzb70yy https://tver.jp/episodes/ephqzb70yy ※4:50〜中野さんの名前が出てます。",
       "url": "https://tver.jp/episodes/ephqzb70yy",
-      "media": "フジテレビ",
       "scheduleDate": "2026-12-05",
-      "day": "土"
+      "day": "土",
+      "media": "フジテレビ"
     },
     {
       "date": "2026-12-08",
@@ -4659,7 +4659,7 @@
       "endTime": "01:59",
       "tag": "SNS",
       "title": "フットンダ王決定戦2027 ワイルドカード予選会",
-      "comment": "💫テレビ情報💫 📺番組名：フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 📺媒体：中京テレビ 📅日時：2026/12/29 00:59〜01:59",
+      "comment": "フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 2026/12/29 00:59 中京テレビ 中京テレビ https://www.ctv.co.jp/futtonda/ https://www.ctv.co.jp/futtonda/ ※中野さんのみ出演",
       "place": "中京テレビ",
       "url": "https://www.ctv.co.jp/futtonda/",
       "links": [
