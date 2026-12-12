@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-12T14:32:03+09:00",
+  "updatedAt": "2026-12-12T19:42:05+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-12",
+      "tag": "Instagram",
+      "title": "Instagram",
+      "comment": "アカウント名: ヤス ナイチンゲールダンス",
+      "url": "https://www.instagram.com/p/Dg2BG8wxEPj/?bqrl=amQ0cHdlbmFlcjU2"
+    },
     {
       "date": "2026-12-12",
       "tag": "Instagram",
