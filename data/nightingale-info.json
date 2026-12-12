@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-12T11:02:07+09:00",
+  "updatedAt": "2026-12-12T14:32:03+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-12",
+      "tag": "Instagram",
+      "title": "Instagram",
+      "comment": "アカウント名: ヤス",
+      "url": "https://www.instagram.com/stories/yasukg1/4050295549004779651?utm_source=ig_story_item_share&knvt=MWxyeTE4d3pneG40cA=="
+    },
     {
       "date": "2026-12-11",
       "tag": "YouTube",
