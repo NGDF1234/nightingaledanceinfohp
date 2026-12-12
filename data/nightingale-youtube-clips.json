@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:22:03+09:00",
+  "updatedAt": "2026-12-12T19:47:06+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|j9N7x2gH2GQ",
+      "videoId": "j9N7x2gH2GQ",
+      "kind": "video",
+      "channelName": "大喜る人たち〈大喜利動画〉",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCv1NhXce8pEWRscUPL4aSTQ",
+      "channelId": "UCv1NhXce8pEWRscUPL4aSTQ",
+      "title": "【大喜利】腰が抜けるほど熱いハンバーグを食べている彦摩呂さん【大喜る人たち1312問目】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=j9N7x2gH2GQ",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-12",
+      "firstSeenAt": "2026-12-12T19:47:06+09:00",
+      "lastStatsUpdatedAt": ""
+    },
     {
       "id": "youtube|SV570T7DxgQ",
       "videoId": "SV570T7DxgQ",
