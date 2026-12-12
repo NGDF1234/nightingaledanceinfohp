@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:42:05+09:00",
+  "updatedAt": "2026-12-13T00:02:07+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -4423,119 +4423,6 @@
       "comment": "",
       "place": "大宮ラクーンよしもと劇場",
       "url": "https://online-ticket.yoshimoto.co.jp/products/fany%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%82%B3%E3%83%AC%E3%82%AB7th-live-%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%82%B3%E3%83%AC%E3%82%AB%E7%A5%AD2026-in%E5%A4%A7%E5%AE%AE-12-9-20-30"
-    },
-    {
-      "date": "2026-12-12",
-      "day": "土",
-      "startTime": "00:00",
-      "endTime": "00:30",
-      "tag": "ラジオ",
-      "title": "文化シヤッターpresents ナイチンゲールダンスのもうきてるラジオ",
-      "comment": "",
-      "place": "CBCラジオ",
-      "url": "https://hicbc.com/radio/nightin/"
-    },
-    {
-      "date": "2026-12-12",
-      "day": "土",
-      "startTime": "09:25",
-      "endTime": "10:15",
-      "tag": "テレビ",
-      "title": "Vタイムズ",
-      "comment": "",
-      "place": "長崎国際テレビ（NIB）",
-      "url": "https://www.nib.jp/tv/vtimes/"
-    },
-    {
-      "date": "2026-12-12",
-      "day": "土",
-      "startTime": "12:00",
-      "endTime": "",
-      "tag": "公演情報",
-      "title": "幕張お気軽寄席！～笑ってホット～12時の部",
-      "comment": "※中野さんのみ出演",
-      "place": "よしもと幕張イオンモール劇場（千葉県）",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E5%B9%95%E5%BC%B5%E3%81%8A%E6%B0%97%E8%BB%BD%E5%AF%84%E5%B8%AD%EF%BC%81%EF%BD%9E%E7%AC%91%E3%81%A3%E3%81%A6%E3%83%9B%E3%83%83%E3%83%88%EF%BD%9E12%E6%99%82%E3%81%AE%E9%83%A8&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form",
-      "openTime": "11:45",
-      "ticketSales": [
-        {
-          "type": "一般販売",
-          "label": "一般発売",
-          "startAt": "2026-11-08T10:00:00+09:00",
-          "endAt": "2026-12-12T10:00:00+09:00",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E5%B9%95%E5%BC%B5%E3%81%8A%E6%B0%97%E8%BB%BD%E5%AF%84%E5%B8%AD%EF%BC%81%EF%BD%9E%E7%AC%91%E3%81%A3%E3%81%A6%E3%83%9B%E3%83%83%E3%83%88%EF%BD%9E12%E6%99%82%E3%81%AE%E9%83%A8&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "day": "土",
-      "startTime": "14:00",
-      "endTime": "",
-      "tag": "公演情報",
-      "title": "幕張お気軽寄席！～笑ってホット～14時の部",
-      "comment": "※中野さんのみ出演",
-      "place": "よしもと幕張イオンモール劇場（千葉県）",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E5%B9%95%E5%BC%B5%E3%81%8A%E6%B0%97%E8%BB%BD%E5%AF%84%E5%B8%AD%EF%BC%81%EF%BD%9E%E7%AC%91%E3%81%A3%E3%81%A6%E3%83%9B%E3%83%83%E3%83%88%EF%BD%9E14%E6%99%82%E3%81%AE%E9%83%A8&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form",
-      "openTime": "13:45",
-      "ticketSales": [
-        {
-          "type": "一般販売",
-          "label": "一般発売",
-          "startAt": "2026-11-08T10:00:00+09:00",
-          "endAt": "2026-12-12T12:00:00+09:00",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E5%B9%95%E5%BC%B5%E3%81%8A%E6%B0%97%E8%BB%BD%E5%AF%84%E5%B8%AD%EF%BC%81%EF%BD%9E%E7%AC%91%E3%81%A3%E3%81%A6%E3%83%9B%E3%83%83%E3%83%88%EF%BD%9E14%E6%99%82%E3%81%AE%E9%83%A8&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "day": "土",
-      "startTime": "16:00",
-      "endTime": "",
-      "tag": "公演情報",
-      "title": "幕張お気軽寄席！～笑ってホット～16時の部",
-      "comment": "※中野さんのみ出演",
-      "place": "よしもと幕張イオンモール劇場（千葉県）",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E5%B9%95%E5%BC%B5%E3%81%8A%E6%B0%97%E8%BB%BD%E5%AF%84%E5%B8%AD%EF%BC%81%EF%BD%9E%E7%AC%91%E3%81%A3%E3%81%A6%E3%83%9B%E3%83%83%E3%83%88%EF%BD%9E16%E6%99%82%E3%81%AE%E9%83%A8&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form",
-      "openTime": "15:45",
-      "ticketSales": [
-        {
-          "type": "一般販売",
-          "label": "一般発売",
-          "startAt": "2026-11-08T10:00:00+09:00",
-          "endAt": "2026-12-12T14:00:00+09:00",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E5%B9%95%E5%BC%B5%E3%81%8A%E6%B0%97%E8%BB%BD%E5%AF%84%E5%B8%AD%EF%BC%81%EF%BD%9E%E7%AC%91%E3%81%A3%E3%81%A6%E3%83%9B%E3%83%83%E3%83%88%EF%BD%9E16%E6%99%82%E3%81%AE%E9%83%A8&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "day": "土",
-      "startTime": "18:30",
-      "endTime": "19:30",
-      "tag": "公演情報",
-      "title": "中野なかるてぃん単独ライブ「てぃん独ライブ」",
-      "comment": "",
-      "place": "よしもと幕張イオンモール劇場（千葉県）",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E5%8D%98%E7%8B%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8C%E3%81%A6%E3%81%83%E3%82%93%E7%8B%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8D&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form",
-      "openTime": "18:15",
-      "ticketSales": [
-        {
-          "type": "抽選販売",
-          "label": "FANY IDメンバー抽選先行",
-          "startAt": "2026-11-11T11:00:00+09:00",
-          "endAt": "2026-11-13T11:00:00+09:00",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E5%8D%98%E7%8B%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8C%E3%81%A6%E3%81%83%E3%82%93%E7%8B%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8D&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form"
-        },
-        {
-          "type": "一般販売",
-          "label": "一般販売",
-          "startAt": "2026-11-15T10:00:00+09:00",
-          "endAt": "",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E5%8D%98%E7%8B%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8C%E3%81%A6%E3%81%83%E3%82%93%E7%8B%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8D&from=2026-12-12&to=2026-12-12&prefectures=0&genre=0&search_type=form"
-        }
-      ]
     },
     {
       "date": "2026-12-13",
