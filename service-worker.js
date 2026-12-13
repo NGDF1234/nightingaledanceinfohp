@@ -1,34 +1,28 @@
-const CACHE_VERSION = "ngd-info-pwa-v88";
+const CACHE_VERSION = "ngd-info-pwa-v89";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./news.html",
-  "./schedule.html",
+  "./renewal.html",
   "./clips.html",
-  "./styles.css?v=205",
-  "./script.js?v=175",
-  "./pwa.js?v=10",
+  "./styles.css?v=206",
+  "./renewal.css",
+  "./script.js?v=179",
+  "./pwa.js?v=11",
   "./manifest.webmanifest",
   "./data/nightingale-info.json",
-  "./data/schedule-history.json",
   "./data/nightingale-youtube-clips.json",
   "./assets/app-icon-v3.jpg",
-  "./assets/header-logo-v3.jpg",
   "./assets/ngd-seamless-background.jpg",
   "./assets/bg-footer.jpg",
   "./assets/hero-bg-v5.jpg",
   "./assets/hero-left-v9.png",
   "./assets/hero-right-v9.png",
   "./assets/hero-logo-frames/comic-pop-10.png",
-  "./assets/heading-news-v20.png",
+  "./assets/heading-news-preview.png",
   "./assets/heading-profile-v20.png",
   "./assets/heading-regular-v39.png",
   "./assets/heading-schedule-v86.png",
-  "./assets/heading-clips-v20.png",
-  "./assets/tab-home-v2.png",
-  "./assets/tab-news-v2.png",
-  "./assets/tab-schedule-v2.png",
-  "./assets/tab-clips-v2.png",
+  "./assets/heading-clips-preview.png",
   "./assets/section-bg-news-v30.jpg",
   "./assets/section-bg-profile-v30.jpg",
   "./assets/section-cycle-1-v49.jpg",
@@ -43,16 +37,16 @@ const APP_SHELL = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_VERSION).then((cache) => cache.addAll(APP_SHELL)));
-  self.skipWaiting();
+  event.waitUntil(self.skipWaiting());
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => key !== CACHE_VERSION).map((key) => caches.delete(key)))
-    )
+    caches.keys().then((keys) => Promise.all(keys
+      .filter((key) => key.startsWith("ngd-info-pwa-") && key !== CACHE_VERSION)
+      .map((key) => caches.delete(key))))
+      .then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
 
 async function networkFirst(request) {
@@ -85,7 +79,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
-    event.respondWith(networkFirst(request).catch(() => caches.match("./index.html")));
+    event.respondWith(networkFirst(request).catch(() => caches.match("./renewal.html")));
     return;
   }
 
@@ -95,38 +89,4 @@ self.addEventListener("fetch", (event) => {
   }
 
   event.respondWith(cacheFirst(request));
-});
-
-self.addEventListener("push", (event) => {
-  const payload = event.data?.json() || {};
-  const title = payload.title || "NightingaleDanceInfo";
-  event.waitUntil(self.registration.showNotification(title, {
-    body: payload.body || "新しい情報があります",
-    icon: "./assets/app-icon-v3.jpg",
-    badge: "./assets/app-icon-v3.jpg",
-    data: { url: payload.url || "./index.html" },
-    tag: payload.tag
-  }));
-});
-
-self.addEventListener("notificationclick", (event) => {
-  event.notification.close();
-  const target = new URL(event.notification.data?.url || "./index.html", self.location.origin).href;
-  event.waitUntil(clients.matchAll({ type: "window", includeUncontrolled: true }).then((windows) => {
-    const existing = windows.find((client) => {
-      try {
-        return new URL(client.url).origin === self.location.origin;
-      } catch (error) {
-        return false;
-      }
-    });
-    if (!existing) return clients.openWindow(target);
-    if ("navigate" in existing) {
-      return existing.navigate(target)
-        .then((client) => (client || existing).focus())
-        .catch(() => clients.openWindow(target));
-    }
-    existing.postMessage({ type: "NGDINFO_NOTIFICATION_NAVIGATE", url: target });
-    return existing.focus();
-  }));
 });

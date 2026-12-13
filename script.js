@@ -314,7 +314,7 @@ function clipChannelLabel(item = {}) {
   const labels = {
     combi_official: "ナイチンゲールダンスチャンネル",
     nakano_personal: "個人（中野）",
-    yasu_personal: "個人（ヤス）",
+    yasu_personal: "個人：ヤス（終了くん）",
     other: "その他"
   };
   return labels[filterType];
@@ -1031,31 +1031,15 @@ function hidePageLoader() {
   }
 }
 
-async function loadInfo() {
+async function loadRegular() {
+  if (!regularGrid) return;
   try {
-    const [response, historyResponse] = await Promise.all([
-      fetch(DATA_PATH, { cache: "no-store" }),
-      fetch("data/schedule-history.json", { cache: "no-store" }).catch(() => null)
-    ]);
+    const response = await fetch(DATA_PATH, { cache: "no-store" });
     if (!response.ok) throw new Error(`Failed to load ${DATA_PATH}`);
     const data = await response.json();
-    const historyData = historyResponse?.ok ? await historyResponse.json() : {};
-    newsItems = Array.isArray(data.news) ? data.news : fallbackNewsItems;
-    scheduleItems = mergeScheduleItems(
-      Array.isArray(historyData.schedule) ? historyData.schedule : [],
-      Array.isArray(data.schedule) ? data.schedule : []
-    );
-    renderNews(newsItems);
-    renderNewsList(newsItems);
     renderRegular(Array.isArray(data.regular) ? data.regular : fallbackRegularItems);
-    renderSchedule(scheduleItems);
   } catch {
-    newsItems = fallbackNewsItems;
-    renderNews(fallbackNewsItems);
-    renderNewsList(fallbackNewsItems);
     renderRegular(fallbackRegularItems);
-    scheduleItems = [];
-    renderSchedule([]);
   }
 }
 
@@ -1328,12 +1312,45 @@ document.addEventListener("keydown", (event) => {
   openCardDetailModal(card.dataset.detailCard || "");
 });
 
-async function initPage() {
-  window.scrollTo(0, 0);
-  await Promise.allSettled([loadInfo(), loadClips()]);
-  await waitForPageImages();
-  window.scrollTo(0, 0);
-  hidePageLoader();
+function showRenewalNotice() {
+  const notice = document.querySelector("#renewal-notice");
+  if (!notice) return;
+
+  const now = Date.now();
+  if (!(Date.parse(notice.dataset.start) <= now && now < Date.parse(notice.dataset.end))) return;
+
+  const key = `renewal-notice-dismissed:${notice.dataset.start}`;
+  try {
+    if (sessionStorage.getItem(key)) return;
+  } catch {}
+
+  notice.addEventListener("close", () => {
+    try {
+      sessionStorage.setItem(key, "1");
+    } catch {}
+  }, { once: true });
+  notice.showModal();
 }
+
+async function initPage() {
+  await Promise.allSettled([loadRegular(), loadClips()]);
+  await waitForPageImages();
+  hidePageLoader();
+  showRenewalNotice();
+}
+
+document.querySelector("#copy-calendar-url")?.addEventListener("click", async () => {
+  const field = document.querySelector("#calendar-subscription-url");
+  const status = document.querySelector("#calendar-copy-status");
+  try {
+    await navigator.clipboard.writeText(field.value);
+    status.textContent = "コピーしました。";
+  } catch {
+    field.focus();
+    field.select();
+    field.setSelectionRange(0, field.value.length);
+    status.textContent = "選択したURLをコピーしてください。";
+  }
+});
 
 initPage();

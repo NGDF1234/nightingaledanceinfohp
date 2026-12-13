@@ -4,7 +4,7 @@
 
 ## 開き方
 
-`index.html` をブラウザで開くと表示できます。依存パッケージやビルド手順は不要です。
+`renewal.html` がホーム画面です。旧トップの `index.html` はメンテナンス画面を表示します。依存パッケージやビルド手順は不要です。
 
 ## GitHub Pages
 
@@ -19,17 +19,16 @@
 ## 更新箇所
 
 - 引き継ぎ手順: `HANDOFF.md`
-- 画面デザイン: `styles.css`
-- ホーム画面: `index.html`
-- NEWS一覧: `news.html`
-- スケジュール一覧: `schedule.html`
+- 画面デザイン: `styles.css`、`renewal.css`
+- ホーム画面: `renewal.html`（最新情報はX、スケジュールはGoogleカレンダー）
 - 動画一覧: `clips.html`
-- ニュース・レギュラー・スケジュールデータ: `data/nightingale-info.json`
+- レギュラー番組データ: `data/nightingale-info.json` の `regular`
 - YouTube動画データ: `data/nightingale-youtube-clips.json`
 
 ## 注意
 
 このサイトは非公式ページです。最新・正確な情報は各公式サイト・公式SNS等で確認してください。
+サイトからのプッシュ通知は終了しました。
 
 ## 著作権について
 

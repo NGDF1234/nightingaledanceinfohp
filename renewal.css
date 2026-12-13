@@ -1,0 +1,259 @@
+.topbar {
+  justify-content: center;
+  min-height: 0;
+}
+
+.topbar .nav {
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  font-family: "Yu Gothic", Meiryo, sans-serif;
+  font-size: .9rem;
+  font-weight: 800;
+}
+
+.topbar .nav a[aria-current="page"] {
+  border-color: var(--blue);
+}
+
+.nav-short {
+  display: none;
+}
+
+#top,
+#news,
+#profile,
+#regular,
+#schedule,
+#clips {
+  scroll-margin-top: 64px;
+}
+
+.home-news-external {
+  padding-bottom: 42px;
+}
+
+.home-news-external .news-action-links {
+  display: grid;
+  width: min(100%, 360px);
+  gap: 10px;
+  overflow: visible;
+}
+
+.home-news-external .news-action-links a {
+  display: flex;
+  align-items: center;
+  max-width: none;
+  min-height: 44px;
+  white-space: normal;
+}
+
+.schedule-calendar {
+  display: block;
+  width: 100%;
+  height: 600px;
+  border: 2px solid #111;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.calendar-actions {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.calendar-subscribe {
+  border: 2px solid #111;
+  border-radius: 6px;
+  background: #fff;
+  font-family: "Yu Gothic", Meiryo, sans-serif;
+}
+
+.calendar-add,
+.calendar-subscribe summary {
+  min-height: 44px;
+  padding: 9px 12px;
+  font-weight: 800;
+}
+
+.calendar-add {
+  display: block;
+  color: #111;
+  text-decoration: none;
+}
+
+.calendar-add:hover {
+  background: #fff4a8;
+}
+
+.calendar-subscribe[open] {
+  padding: 0 12px 10px;
+}
+
+.calendar-subscribe[open] summary {
+  margin-inline: -12px;
+}
+
+.calendar-subscribe summary {
+  cursor: pointer;
+}
+
+.calendar-subscribe label {
+  display: block;
+  margin-top: 8px;
+  font-size: .875rem;
+}
+
+.calendar-subscribe-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.calendar-subscribe-controls input,
+.calendar-subscribe-controls button {
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid #777;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font: inherit;
+}
+
+.calendar-subscribe-controls button {
+  background: var(--yellow);
+  color: #111;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+#calendar-copy-status:not(:empty) {
+  display: block;
+  margin-top: 4px;
+  font-size: .875rem;
+}
+
+.preview-button,
+.row-title .preview-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 7px 14px;
+  border: 2px solid #111;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: #111;
+  font-family: "Yu Gothic", Meiryo, sans-serif;
+  font-weight: 900;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.preview-button:hover {
+  box-shadow: 2px 2px 0 #111;
+}
+
+.renewal-notice {
+  width: min(calc(100% - 32px), 460px);
+  max-height: calc(100% - 32px);
+  overflow: auto;
+  padding: 20px;
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  font: 400 1rem/1.65 "Yu Gothic", Meiryo, sans-serif;
+}
+
+.renewal-notice::backdrop {
+  background: rgb(0 0 0 / 60%);
+}
+
+body:has(.renewal-notice[open]) {
+  overflow: hidden;
+}
+
+.renewal-notice h2 {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid var(--blue);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.renewal-notice p {
+  margin: 0 0 12px;
+}
+
+.renewal-notice form {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.clips-section-title {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.clips-section-title .clips-list-link {
+  min-height: 48px;
+  padding-inline: 18px;
+  font-size: 1.125rem;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding-bottom: 0;
+  }
+
+  body::after {
+    content: none;
+  }
+
+  .topbar {
+    display: flex;
+    padding: 6px 12px;
+  }
+
+  .topbar .nav {
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 2px;
+    padding: 0;
+    font-size: .75rem;
+  }
+
+  .topbar .nav a {
+    display: flex;
+    align-items: center;
+    min-height: 36px;
+    padding-inline: 3px;
+  }
+
+  .nav-full {
+    display: none;
+  }
+
+  .nav-short {
+    display: inline;
+  }
+
+  .footer {
+    margin-bottom: 0;
+    padding-bottom: calc(18px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 360px) {
+  .topbar .nav {
+    font-size: .6875rem;
+  }
+
+  .topbar .nav a {
+    padding-inline: 0;
+  }
+}

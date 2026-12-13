@@ -74,7 +74,7 @@ data/nightingale-youtube-clips.json
 
 ## `data/nightingale-info.json`
 
-NEWS、REGULAR、SCHEDULE、アプリPush用のチケット通知予定を入れるJSONです。
+公開サイトでは REGULAR のみ使用します。NEWS と SCHEDULE は従来の保存データです。
 
 ```json
 {
@@ -161,12 +161,7 @@ NEWS、REGULAR、SCHEDULE、アプリPush用のチケット通知予定を入れ
 - YouTubeのNEWSは `url` から動画IDを判定できる場合、ポップアップ再生になります。
 - REGULARは `period.startDate` 以降に表示し、`period.endDate` がある場合はその日まで表示します。終了日未定の場合は `endDate` を入れません。
 - REGULARのカテゴリは `tag` に入れます。値は `テレビ`、`ラジオ`、`公演情報`、`イベント`、`連載・コラム・インタビュー記事` です。放送局や配信元などの媒体は `media` に入れます。
-- チケット通知は、NEWSまたはSCHEDULEの各項目に `ticketSales` を入れてください。`ticketReminders` は古い形式として読み込みますが、新規出力は不要です。
-- `ticketSales.type` は `抽選販売`、`先着販売`、`一般販売` のいずれかにしてください。
-- `抽選販売` は `startAt` の時刻と、`endAt` の30分前に通知します。`endAt` がない場合、終了前通知は送りません。
-- `先着販売`、`一般販売` は `startAt` の30分前に通知します。
-- `startAt`、`endAt` は `YYYY-MM-DDTHH:mm:ss+09:00` 形式で出してください。
-- `ticketSales.url` は通知をタップした時のリンク先です。なければ項目の `url` を使います。
+- プッシュ通知は終了しました。通知用のデータ出力は不要です。
 
 ## `data/nightingale-youtube-clips.json`
 

@@ -11,7 +11,8 @@
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="assets/app-icon-v3.jpg" type="image/jpeg">
     <link rel="apple-touch-icon" href="assets/app-icon-v3.jpg">
-    <link rel="stylesheet" href="styles.css?v=205">
+    <link rel="stylesheet" href="styles.css?v=206">
+    <link rel="stylesheet" href="renewal.css">
   </head>
   <body class="is-loading" data-clips-mode="all">
     <div class="page-loader" id="page-loader" aria-live="polite" aria-label="読み込み中">
@@ -24,15 +25,12 @@
       </span>
     </div>
     <header class="topbar">
-      <a class="site-logo" href="index.html#top" aria-label="ホーム">
-        <img src="assets/header-logo-v3.jpg" alt="ナイチンゲールダンス 非公式まとめサイト">
-      </a>
-      <nav class="nav" aria-label="主なナビゲーション">
-        <a href="index.html#news">NEWS</a>
-        <a href="index.html#profile">PROFILE</a>
-        <a href="index.html#regular">REGULAR</a>
-        <a href="schedule.html">SCHEDULE</a>
-        <a href="clips.html">CLIPS</a>
+      <nav class="nav" aria-label="主要ナビゲーション">
+        <a href="renewal.html#profile">プロフィール</a>
+        <a href="renewal.html#news" aria-label="最新情報・チケット"><span class="nav-full">最新情報・チケット</span><span class="nav-short" aria-hidden="true">最新情報</span></a>
+        <a href="renewal.html#regular">レギュラー</a>
+        <a href="renewal.html#schedule">スケジュール</a>
+        <a href="clips.html" aria-current="page">動画</a>
       </nav>
     </header>
 
@@ -42,7 +40,7 @@
           <div>
             <h2>CLIPS</h2>
           </div>
-          <a class="section-link-button" href="index.html#clips">HOME →</a>
+          <a class="section-link-button" href="renewal.html#clips">HOME</a>
         </div>
         <details class="list-search-toggle">
           <summary>検索条件</summary>
@@ -109,7 +107,7 @@
               <legend>チャンネル</legend>
               <label><input type="checkbox" name="clip-channel" value="combi_official" checked> ナイチンゲールダンスチャンネル</label>
               <label><input type="checkbox" name="clip-channel" value="nakano_personal" checked> 個人（中野）</label>
-              <label><input type="checkbox" name="clip-channel" value="yasu_personal" checked> 個人（ヤス）</label>
+              <label><input type="checkbox" name="clip-channel" value="yasu_personal" checked> 個人：ヤス（終了くん）</label>
               <label><input type="checkbox" name="clip-channel" value="other" checked> その他</label>
             </fieldset>
             <label class="clips-sort-field">
@@ -143,15 +141,8 @@
       <p>当サイトの複製、改変、再配布を禁止します。</p>
     </footer>
 
-    <nav class="app-tabbar" aria-label="アプリナビゲーション">
-      <a href="index.html#top" aria-label="HOME"><span class="tab-icon tab-home"></span></a>
-      <a href="news.html" aria-label="NEWS"><span class="tab-icon tab-news"></span></a>
-      <a href="schedule.html" aria-label="スケジュール"><span class="tab-icon tab-schedule"></span></a>
-      <a class="is-active" href="clips.html" aria-label="CLIPS"><span class="tab-icon tab-clips"></span></a>
-    </nav>
-
-    <script src="script.js?v=175"></script>
-    <script src="pwa.js?v=10"></script>
+    <script src="script.js?v=179"></script>
+    <script src="pwa.js?v=11"></script>
   </body>
 </html>
 

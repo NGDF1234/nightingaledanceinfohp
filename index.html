@@ -3,196 +3,37 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>NightingaleDanceInfo | ナイチンゲールダンス非公式まとめサイト</title>
-    <meta name="description" content="ナイチンゲールダンスの情報をまとめる非公式まとめサイトです。">
-    <meta name="theme-color" content="#32226e">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#fff">
+    <title>メンテナンス中 | NightingaleDanceInfo</title>
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="assets/app-icon-v3.jpg" type="image/jpeg">
     <link rel="apple-touch-icon" href="assets/app-icon-v3.jpg">
-    <link rel="stylesheet" href="styles.css?v=206">
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        display: grid;
+        min-height: 100vh;
+        min-height: 100svh;
+        place-items: center;
+        margin: 0;
+        padding: 24px;
+        background: #fff;
+        color: #111;
+        font: 1rem/1.7 system-ui, sans-serif;
+        text-align: center;
+      }
+      main { max-width: 34rem; }
+      img { display: block; margin: 0 auto 24px; max-width: 100%; }
+      h1 { margin: 0 0 12px; font-size: 1.75rem; }
+      p { margin: 0; }
+    </style>
   </head>
-  <body class="is-loading home-page">
-    <div class="page-loader" id="page-loader" aria-live="polite" aria-label="読み込み中">
-      <span class="loader-motion" aria-hidden="true">
-        <img src="assets/loader-frames/loader-frame-v112-1.png" alt="">
-        <img src="assets/loader-frames/loader-frame-v112-2.png" alt="">
-        <img src="assets/loader-frames/loader-frame-v112-3.png" alt="">
-        <img src="assets/loader-frames/loader-frame-v112-4.png" alt="">
-        <img src="assets/loader-frames/loader-frame-v112-5.png" alt="">
-      </span>
-    </div>
-    <header class="topbar">
-      <a class="site-logo" href="#top" aria-label="ホーム">
-        <img src="assets/header-logo-v3.jpg" alt="ナイチンゲールダンス 非公式まとめサイト">
-      </a>
-      <nav class="nav" aria-label="主要ナビゲーション">
-        <a href="#news">NEWS</a>
-        <a href="#profile">PROFILE</a>
-        <a href="#regular">REGULAR</a>
-        <a href="#schedule">SCHEDULE</a>
-        <a href="#clips">CLIPS</a>
-      </nav>
-    </header>
-
-    <main id="top">
-      <section class="hero">
-        <img class="hero-art" src="assets/hero-bg-v5.jpg" alt="青と紫のコミック調背景">
-        <img class="hero-silhouette hero-silhouette-left" src="assets/hero-right-v9.png" alt="">
-        <img class="hero-silhouette hero-silhouette-right" src="assets/hero-left-v9.png" alt="">
-        <div class="hero-title">
-          <img class="hero-logo" src="assets/hero-logo-frames/comic-pop-10.png" alt="">
-        </div>
-        <p class="hero-note">※非公式まとめサイトです</p>
-      </section>
-
-      <section class="news-section home-reveal-block" id="news">
-        <div class="section-title row-title">
-          <div>
-            <img class="heading-art" src="assets/heading-news-v20.png" alt="NEWS 最新情報">
-          </div>
-          <a class="section-link-button" href="news.html">NEWS一覧へ →</a>
-        </div>
-        <div class="news-grid" id="news-grid" aria-live="polite"></div>
-        <div class="news-action-links" aria-label="チケット関連リンク">
-          <a href="https://ticket.fany.lol/search/event?keywords=%E3%83%8A%E3%82%A4%E3%83%81%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%AB%E3%83%80%E3%83%B3%E3%82%B9&from=&to=&ngk_accepting=on&ngk_sale=on&prefectures=0&genre=0&search_type=form" target="_blank" rel="noreferrer">販売中のチケットへ →</a>
-          <a href="https://online-ticket.yoshimoto.co.jp/search?q=%E3%83%8A%E3%82%A4%E3%83%81%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%AB%E3%83%80%E3%83%B3%E3%82%B9&type=product" target="_blank" rel="noreferrer">販売中・視聴可能な配信チケットへ →</a>
-        </div>
-      </section>
-
-
-      <section class="profile-section home-reveal-block" id="profile">
-        <div class="section-title row-title">
-          <div>
-            <img class="heading-art" src="assets/heading-profile-v20.png" alt="PROFILE プロフィール">
-          </div>
-        </div>
-        <div class="profile-grid">
-          <article class="profile-card nakaru-card">
-            <div>
-              <h3>中野なかるてぃん</h3>
-              <p class="standing-position">立ち位置は向かって左。</p>
-              <p>ボケ担当。山梨県出身、1994年8月28日生まれ。</p>
-              <p class="chip-heading">趣味・特技</p>
-              <div class="chips">
-                <span>クイズ</span><span>受験</span><span>高音</span>
-              </div>
-              <a class="section-link-button official-profile-link" href="https://profile.yoshimoto.co.jp/talent/7032" target="_blank" rel="noreferrer">公式プロフィール →</a>
-              <div class="profile-links" aria-label="中野なかるてぃん 公式SNS">
-                <a href="https://x.com/nakalthyn" target="_blank" rel="noreferrer">X</a>
-                <a href="https://www.instagram.com/nakalthyn" target="_blank" rel="noreferrer">Instagram</a>
-                <a href="https://www.threads.com/@nakalthyn?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noreferrer">Threads</a>
-                <a href="https://youtube.com/@nakalthyyn" target="_blank" rel="noreferrer">YouTube</a>
-              </div>
-            </div>
-          </article>
-          <article class="profile-card yasu-card">
-            <div>
-              <h3>ヤス</h3>
-              <p class="standing-position">立ち位置は向かって右。</p>
-              <p>ツッコミ担当。長崎県出身、1993年5月27日生まれ。</p>
-              <p class="chip-heading">趣味・特技</p>
-              <div class="chips">
-                <span>麻雀</span><span>FPS</span><span>けん玉</span>
-              </div>
-              <div class="profile-links" aria-label="ヤス 公式SNS">
-                <a href="https://x.com/yasukg1" target="_blank" rel="noreferrer">X</a>
-                <a href="https://www.instagram.com/yasukg1" target="_blank" rel="noreferrer">Instagram</a>
-                <a href="https://youtube.com/@vlog-ju3mn" target="_blank" rel="noreferrer">YouTube</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="regular-section home-reveal-block" id="regular">
-        <div class="section-title">
-          <img class="heading-art" src="assets/heading-regular-v39.png" alt="REGULAR レギュラー番組">
-        </div>
-        <div class="regular-grid" id="regular-grid">
-          <article class="news-card regular-card">
-            <span class="news-tag">TV</span>
-            <h3>Vタイムズ</h3>
-            <div class="regular-detail">長崎国際テレビ</div>
-            <div class="regular-detail">毎週土曜 9:25〜10:15</div>
-            <a class="regular-link" href="https://www.nib.jp/tv/vtimes/" target="_blank" rel="noreferrer">長崎国際テレビ →</a>
-          </article>
-          <article class="news-card regular-card">
-            <span class="news-tag">RADIO</span>
-            <h3>文化シヤッターpresents ナイチンゲールダンスのもうきてるラジオ</h3>
-            <div class="regular-detail">CBCラジオ</div>
-            <div class="regular-detail">毎週金曜 24:00〜24:30</div>
-            <a class="regular-link" href="https://hicbc.com/radio/nightin/" target="_blank" rel="noreferrer">CBCラジオ公式 →</a>
-          </article>
-          <article class="news-card regular-card">
-            <span class="news-tag">RADIO</span>
-            <h3>ヤスマロティン</h3>
-            <div class="regular-detail">Artistspoken</div>
-            <div class="regular-detail">毎週金曜 18:00頃 配信</div>
-            <a class="regular-link" href="https://artistspoken.com/artist/naitingerudansu-kannagimaro" target="_blank" rel="noreferrer">Artistspoken公式 →</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="schedule-section home-reveal-block" id="schedule">
-        <div class="section-title row-title">
-          <div>
-            <img class="heading-art heading-schedule-art" src="assets/heading-schedule-v86.png" alt="SCHEDULE スケジュール">
-          </div>
-          <a class="section-link-button" href="schedule.html">スケジュール一覧へ →</a>
-        </div>
-        <div class="schedule-list" id="schedule-list" aria-live="polite"></div>
-      </section>
-
-      <section class="info-band clips-only home-reveal-block">
-        <article class="clips-panel" id="clips">
-          <div class="section-title light-title row-title">
-            <div>
-              <img class="heading-art" src="assets/heading-clips-v20.png" alt="CLIPS おすすめ動画">
-            </div>
-            <a href="clips.html">動画一覧へ →</a>
-          </div>
-          <div class="clips-grid" id="clips-grid" aria-live="polite">
-            <button class="clip-card" type="button" data-video-id="Z0mjkhTVWIc" data-video-title="【漫才】同窓会">
-              <span class="clip-thumb">
-                <img src="https://i.ytimg.com/vi/Z0mjkhTVWIc/hqdefault.jpg" data-video-id="Z0mjkhTVWIc" data-thumb-step="hqdefault" alt="【漫才】同窓会">
-              </span>
-              <span>
-                <strong>【漫才】同窓会</strong>
-                <small>2022.12.30</small>
-              </span>
-            </button>
-          </div>
-        </article>
-      </section>
+  <body>
+    <main>
+      <img src="assets/app-icon-v3.jpg" width="96" height="96" alt="NGD info 非公式">
+      <h1>メンテナンス中</h1>
+      <p>サイトのリニューアルに向けて準備中です。<br>公開までしばらくお待ちください。</p>
     </main>
-
-    <div class="video-modal" id="video-modal" hidden>
-      <div class="video-modal-backdrop" data-video-close></div>
-      <div class="video-modal-panel" role="dialog" aria-modal="true" aria-label="YouTube動画">
-        <button class="video-modal-close" type="button" data-video-close aria-label="閉じる">×</button>
-        <div class="video-modal-frame" id="video-modal-frame"></div>
-      </div>
-    </div>
-
-    <footer class="footer">
-      <p>このサイトは、ナイチンゲールダンスに関する情報をまとめた非公式サイトです。</p>
-      <p>最新・正確な情報については、各公式サイト・公式SNS等をご確認ください。</p>
-      <p>お問い合わせ・情報提供等は、<a href="https://x.com/ngdinfo" target="_blank" rel="noreferrer">X「ナイチンゲールダンスまとめ」（@ngdinfo）</a>のDMまでお願いいたします。</p>
-      <p>© 2026 NGD info</p>
-      <p>当サイトの複製、改変、再配布を禁止します。</p>
-    </footer>
-
-    <nav class="app-tabbar" aria-label="アプリナビゲーション">
-      <a class="is-active" href="#top" aria-label="HOME"><span class="tab-icon tab-home"></span></a>
-      <a href="news.html" aria-label="NEWS"><span class="tab-icon tab-news"></span></a>
-      <a href="schedule.html" aria-label="スケジュール"><span class="tab-icon tab-schedule"></span></a>
-      <a href="clips.html" aria-label="CLIPS"><span class="tab-icon tab-clips"></span></a>
-    </nav>
-
-    <script src="script.js?v=175"></script>
-    <script src="pwa.js?v=10"></script>
   </body>
 </html>
 
