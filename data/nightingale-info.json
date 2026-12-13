@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:17:04+09:00",
+  "updatedAt": "2026-12-14T00:02:33+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -4432,33 +4432,6 @@
       "url": "https://online-ticket.yoshimoto.co.jp/products/fany%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%82%B3%E3%83%AC%E3%82%AB7th-live-%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%82%B3%E3%83%AC%E3%82%AB%E7%A5%AD2026-in%E5%A4%A7%E5%AE%AE-12-9-20-30"
     },
     {
-      "date": "2026-12-13",
-      "day": "日",
-      "startTime": "16:30",
-      "endTime": "",
-      "tag": "公演情報",
-      "title": "大宮占い部屋～中野なかるてぃんの2027年を占おう～",
-      "comment": "※中野さんのみ出演",
-      "place": "大宮ラクーンよしもと劇場（埼玉県）",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E5%A4%A7%E5%AE%AE%E5%8D%A0%E3%81%84%E9%83%A8%E5%B1%8B%EF%BD%9E%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E3%81%AE2027%E5%B9%B4%E3%82%92%E5%8D%A0%E3%81%8A%E3%81%86%EF%BD%9E&from=2026-12-13&to=2026-12-13&prefectures=0&genre=0&search_type=form",
-      "openTime": "16:15",
-      "ticketSales": [
-        {
-          "type": "一般販売",
-          "label": "一般発売",
-          "startAt": "2026-12-01T10:00:00+09:00",
-          "endAt": "2026-12-13T14:30:00+09:00",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E5%A4%A7%E5%AE%AE%E5%8D%A0%E3%81%84%E9%83%A8%E5%B1%8B%EF%BD%9E%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E3%81%AE2027%E5%B9%B4%E3%82%92%E5%8D%A0%E3%81%8A%E3%81%86%EF%BD%9E&from=2026-12-13&to=2026-12-13&prefectures=0&genre=0&search_type=form"
-        }
-      ],
-      "links": [
-        {
-          "title": "FANY Online Ticket",
-          "url": "https://online-ticket.yoshimoto.co.jp/products/大宮占い部屋-中野なかるてぃんの2027年を占おう-12-13-16-30"
-        }
-      ]
-    },
-    {
       "date": "2026-12-15",
       "day": "火",
       "startTime": "19:00",
@@ -5521,6 +5494,28 @@
     },
     {
       "date": "2027-06-05",
+      "day": "土",
+      "startTime": "09:25",
+      "endTime": "10:15",
+      "tag": "テレビ",
+      "title": "Vタイムズ",
+      "comment": "",
+      "place": "長崎国際テレビ（NIB）",
+      "url": "https://www.nib.jp/tv/vtimes/"
+    },
+    {
+      "date": "2027-06-12",
+      "day": "土",
+      "startTime": "00:00",
+      "endTime": "00:30",
+      "tag": "ラジオ",
+      "title": "文化シヤッターpresents ナイチンゲールダンスのもうきてるラジオ",
+      "comment": "",
+      "place": "CBCラジオ",
+      "url": "https://hicbc.com/radio/nightin/"
+    },
+    {
+      "date": "2027-06-12",
       "day": "土",
       "startTime": "09:25",
       "endTime": "10:15",
