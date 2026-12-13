@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-14T00:02:33+09:00",
+  "updatedAt": "2026-12-14T01:02:46+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
-      "date": "2026-12-13",
-      "tag": "Instagram",
-      "title": "Instagram",
-      "comment": "アカウント名: ヤス ナイチンゲールダンス",
-      "url": "https://www.instagram.com/p/Dg329qdR3b_/?avpt=Z3R3ZTJpcTBuaG0w"
-    },
-    {
-      "date": "2026-12-13",
-      "tag": "テレビ",
-      "title": "フットンダ王決定戦2027 ワイルドカード予選会",
-      "comment": "💫テレビ情報💫 📺番組名：フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 📺媒体：中京テレビ 📅日時：2026/12/29 00:59〜01:59",
+      "date": "2026-12-14",
+      "tag": "SNS",
+      "title": "X",
+      "comment": "フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 2026/12/29 00:59 中京テレビ 中京テレビ https://www.ctv.co.jp/futtonda/ https://www.ctv.co.jp/futtonda/ ※中野さんのみ出演",
       "url": "https://www.ctv.co.jp/futtonda/",
-      "media": "中京テレビ",
       "scheduleDate": "2026-12-29",
       "day": "火",
       "startTime": "00:59",
       "endTime": "01:59",
+      "media": "中京テレビ",
       "links": [
         {
           "title": "X",
           "url": "https://x.com/futtonda2013/status/2130392722204983581"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "tag": "Instagram",
+      "title": "Instagram",
+      "comment": "アカウント名: ヤス ナイチンゲールダンス",
+      "url": "https://www.instagram.com/p/Dg329qdR3b_/?avpt=Z3R3ZTJpcTBuaG0w"
     },
     {
       "date": "2026-12-12",
@@ -4639,7 +4639,7 @@
       "endTime": "01:59",
       "tag": "SNS",
       "title": "フットンダ王決定戦2027 ワイルドカード予選会",
-      "comment": "💫テレビ情報💫 📺番組名：フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 📺媒体：中京テレビ 📅日時：2026/12/29 00:59〜01:59",
+      "comment": "フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 2026/12/29 00:59 中京テレビ 中京テレビ https://www.ctv.co.jp/futtonda/ https://www.ctv.co.jp/futtonda/ ※中野さんのみ出演",
       "place": "中京テレビ",
       "url": "https://www.ctv.co.jp/futtonda/",
       "links": [
