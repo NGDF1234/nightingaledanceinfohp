@@ -4,7 +4,7 @@
   "short_name": "NGD Info",
   "description": "ナイチンゲールダンスの情報をまとめる非公式サイトです。",
   "lang": "ja",
-  "start_url": "./renewal.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",

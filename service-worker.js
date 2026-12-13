@@ -1,8 +1,7 @@
-const CACHE_VERSION = "ngd-info-pwa-v89";
+const CACHE_VERSION = "ngd-info-pwa-v90";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./renewal.html",
   "./clips.html",
   "./styles.css?v=206",
   "./renewal.css",
@@ -79,7 +78,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
-    event.respondWith(networkFirst(request).catch(() => caches.match("./renewal.html")));
+    event.respondWith(networkFirst(request).catch(() => caches.match("./index.html")));
     return;
   }
 

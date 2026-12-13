@@ -4,7 +4,7 @@
 
 ## 開き方
 
-`renewal.html` がホーム画面です。旧トップの `index.html` はメンテナンス画面を表示します。依存パッケージやビルド手順は不要です。
+`index.html` がホーム画面です。依存パッケージやビルド手順は不要です。
 
 ## GitHub Pages
 
@@ -20,7 +20,7 @@
 
 - 引き継ぎ手順: `HANDOFF.md`
 - 画面デザイン: `styles.css`、`renewal.css`
-- ホーム画面: `renewal.html`（最新情報はX、スケジュールはGoogleカレンダー）
+- ホーム画面: `index.html`（最新情報はX、スケジュールはGoogleカレンダー）
 - 動画一覧: `clips.html`
 - レギュラー番組データ: `data/nightingale-info.json` の `regular`
 - YouTube動画データ: `data/nightingale-youtube-clips.json`
