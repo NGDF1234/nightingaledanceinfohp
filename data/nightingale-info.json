@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-14T17:02:35+09:00",
+  "updatedAt": "2026-12-14T20:27:06+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-14",
+      "tag": "YouTube",
+      "title": "#35「サングラス15個」【ナイチンゲールダンスのもうきてるラジオ】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=EglJRXpFRSk",
+      "channelName": "文化シヤッターpresentsナイチンゲールダンスのもうきてるラジオ【CBCラジオ】",
+      "media": "CBCラジオ"
+    },
     {
       "date": "2026-12-14",
       "tag": "Instagram",
