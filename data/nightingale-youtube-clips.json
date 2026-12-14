@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:02:46+09:00",
+  "updatedAt": "2026-12-14T19:12:07+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|pxO7qsJnHHI",
+      "videoId": "pxO7qsJnHHI",
+      "kind": "video",
+      "channelName": "大喜る人たち〈大喜利動画〉",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCv1NhXce8pEWRscUPL4aSTQ",
+      "channelId": "UCv1NhXce8pEWRscUPL4aSTQ",
+      "title": "【大喜利】警察官と同棲した日々の思い出【大喜る人たち1313問目】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=pxO7qsJnHHI",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-14",
+      "firstSeenAt": "2026-12-14T19:12:07+09:00",
+      "lastStatsUpdatedAt": ""
+    },
     {
       "id": "youtube|j9N7x2gH2GQ",
       "videoId": "j9N7x2gH2GQ",
