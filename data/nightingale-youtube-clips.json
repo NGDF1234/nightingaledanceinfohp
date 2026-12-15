@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:57:18+09:00",
+  "updatedAt": "2026-12-15T20:02:40+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -39,8 +39,8 @@
       "comment": "",
       "url": "https://www.youtube.com/watch?v=gQ88SEVHnR4",
       "viewCount": 0,
-      "durationSeconds": 0,
-      "duration": "",
+      "durationSeconds": 1375,
+      "duration": "22:55",
       "uploadDate": "2026-12-15",
       "firstSeenAt": "2026-12-15T19:57:18+09:00",
       "lastStatsUpdatedAt": ""
