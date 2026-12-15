@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-15T23:42:16+09:00",
+  "updatedAt": "2026-12-15T23:57:07+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-15",
+      "tag": "YouTube",
+      "title": "【大喜利】ポジティブすぎて怖いアンパンマン【大喜る人たち1314問目】",
+      "comment": "※中野さん出演",
+      "url": "https://youtu.be/yJF8w2mRzAU?si=_MVNZXI8zUmAFC2X",
+      "channelName": "大喜る人たち〈大喜利動画〉"
+    },
     {
       "date": "2026-12-15",
       "tag": "Instagram",
