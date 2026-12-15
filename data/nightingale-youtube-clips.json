@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:12:07+09:00",
+  "updatedAt": "2026-12-15T19:17:27+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|v6m62sqa1MI",
+      "videoId": "v6m62sqa1MI",
+      "kind": "video",
+      "channelName": "official令和ロマン【公式】",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCEz6Z7EgtSi-rPes-SIKJEg",
+      "channelId": "UCEz6Z7EgtSi-rPes-SIKJEg",
+      "title": "【激闘】残の申し子・ナイチン中野なかるてぃん電撃参戦！「M-1エントリーナンバーバトラー2026」【令和ロマン】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=v6m62sqa1MI",
+      "viewCount": 196,
+      "durationSeconds": 2232,
+      "duration": "37:12",
+      "uploadDate": "2026-12-15",
+      "firstSeenAt": "2026-12-15T19:17:27+09:00",
+      "lastStatsUpdatedAt": "2026-12-15T19:17:27+09:00"
+    },
     {
       "id": "youtube|pxO7qsJnHHI",
       "videoId": "pxO7qsJnHHI",

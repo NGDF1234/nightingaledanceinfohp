@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-15T00:42:10+09:00",
+  "updatedAt": "2026-12-15T19:17:27+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-15",
+      "tag": "YouTube",
+      "title": "【激闘】残の申し子・ナイチン中野なかるてぃん電撃参戦！「M-1エントリーナンバーバトラー2026」【令和ロマン】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=v6m62sqa1MI",
+      "channelName": "official令和ロマン【公式】",
+      "media": "stand.fm"
+    },
     {
       "date": "2026-12-15",
       "tag": "Instagram",
