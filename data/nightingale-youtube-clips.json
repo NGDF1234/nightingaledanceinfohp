@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:17:27+09:00",
+  "updatedAt": "2026-12-15T19:57:18+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|gQ88SEVHnR4",
+      "videoId": "gQ88SEVHnR4",
+      "kind": "video",
+      "channelName": "ヤスチャンネル",
+      "channelType": "yasu_personal",
+      "channelUrl": "https://www.youtube.com/@vlog-ju3mn",
+      "channelId": "UC2sTd5vefWLrDsm6U99a0vg",
+      "title": "【終了くん】誕生日の熊プロさんに指輪作った【紅しょうが】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=gQ88SEVHnR4",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-15",
+      "firstSeenAt": "2026-12-15T19:57:18+09:00",
+      "lastStatsUpdatedAt": ""
+    },
     {
       "id": "youtube|v6m62sqa1MI",
       "videoId": "v6m62sqa1MI",
