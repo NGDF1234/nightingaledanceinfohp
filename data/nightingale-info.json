@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:52:39+09:00",
+  "updatedAt": "2026-12-17T00:02:15+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -4611,40 +4611,6 @@
       "comment": "※1:11:41〜終了くん出演",
       "place": "その他配信イベント",
       "url": "https://online-ticket.yoshimoto.co.jp/products/naruchan-261215"
-    },
-    {
-      "date": "2026-12-16",
-      "day": "水",
-      "startTime": "18:00",
-      "endTime": "19:00",
-      "tag": "公演情報",
-      "title": "海賊バレエ",
-      "comment": "※中野さんのみ出演",
-      "place": "よしもと幕張イオンモール劇場（千葉県）",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E6%B5%B7%E8%B3%8A%E3%83%90%E3%83%AC%E3%82%A8&from=2026-12-16&to=2026-12-16&prefectures=0&genre=0&search_type=form",
-      "openTime": "17:45",
-      "ticketSales": [
-        {
-          "type": "抽選販売",
-          "label": "FANY IDメンバー抽選先行",
-          "startAt": "2026-11-04T11:00:00+09:00",
-          "endAt": "2026-11-06T11:00:00+09:00",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E6%B5%B7%E8%B3%8A%E3%83%90%E3%83%AC%E3%82%A8&from=2026-12-16&to=2026-12-16&prefectures=0&genre=0&search_type=form"
-        },
-        {
-          "type": "一般販売",
-          "label": "一般販売",
-          "startAt": "2026-11-08T10:00:00+09:00",
-          "endAt": "",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E6%B5%B7%E8%B3%8A%E3%83%90%E3%83%AC%E3%82%A8&from=2026-12-16&to=2026-12-16&prefectures=0&genre=0&search_type=form"
-        }
-      ],
-      "links": [
-        {
-          "title": "FANY Online Ticket",
-          "url": "https://online-ticket.yoshimoto.co.jp/products/海賊バレエ-12-16-18-00"
-        }
-      ]
     },
     {
       "date": "2026-12-17",
