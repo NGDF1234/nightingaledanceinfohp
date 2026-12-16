@@ -3508,6 +3508,47 @@
     {
       "date": "2027-01-30",
       "day": "土",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "tag": "公演情報",
+      "title": "神回サミット",
+      "comment": "※中野さんのみ出演",
+      "place": "渋谷よしもと漫才劇場（東京都）",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%A5%9E%E5%9B%9E%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88&from=2027-01-30&to=2027-01-30&prefectures=0&genre=0&search_type=form",
+      "openTime": "18:45",
+      "ticketSales": [
+        {
+          "type": "抽選販売",
+          "label": "FANY IDプレミアムメンバー抽選先行",
+          "startAt": "2026-11-25T11:00:00+09:00",
+          "endAt": "2026-11-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E7%A5%9E%E5%9B%9E%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88&from=2027-01-30&to=2027-01-30&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "抽選販売",
+          "label": "FANY IDメンバー抽選先行",
+          "startAt": "2026-11-25T11:00:00+09:00",
+          "endAt": "2026-11-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E7%A5%9E%E5%9B%9E%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88&from=2027-01-30&to=2027-01-30&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "一般販売",
+          "label": "一般販売",
+          "startAt": "2026-12-05T10:00:00+09:00",
+          "endAt": "",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E7%A5%9E%E5%9B%9E%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88&from=2027-01-30&to=2027-01-30&prefectures=0&genre=0&search_type=form"
+        }
+      ],
+      "links": [
+        {
+          "title": "FANY Online Ticket",
+          "url": "https://online-ticket.yoshimoto.co.jp/products/神回サミット-1-30-19-00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-30",
+      "day": "土",
       "startTime": "22:00",
       "endTime": "23:00",
       "tag": "テレビ",
