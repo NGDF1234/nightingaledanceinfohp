@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:57:07+09:00",
+  "updatedAt": "2026-12-16T22:52:39+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|YGRGs890HnM",
+      "videoId": "YGRGs890HnM",
+      "kind": "video",
+      "channelName": "大喜る人たち〈大喜利動画〉",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCv1NhXce8pEWRscUPL4aSTQ",
+      "channelId": "UCv1NhXce8pEWRscUPL4aSTQ",
+      "title": "【大喜利】漫画みたいな世界史、どんなの？【大喜る人たち1315問目】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=YGRGs890HnM",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-16",
+      "firstSeenAt": "2026-12-16T22:52:39+09:00",
+      "lastStatsUpdatedAt": ""
+    },
     {
       "id": "youtube|gQ88SEVHnR4",
       "videoId": "gQ88SEVHnR4",
