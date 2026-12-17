@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:52:39+09:00",
+  "updatedAt": "2026-12-17T18:12:06+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|ptn3UQPkKz4",
+      "videoId": "ptn3UQPkKz4",
+      "kind": "video",
+      "channelName": "大喜る人たち〈大喜利動画〉",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCv1NhXce8pEWRscUPL4aSTQ",
+      "channelId": "UCv1NhXce8pEWRscUPL4aSTQ",
+      "title": "【大喜利】寿司屋が作ったラブソング【大喜る人たち1316問目】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=ptn3UQPkKz4",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-17",
+      "firstSeenAt": "2026-12-17T18:12:06+09:00",
+      "lastStatsUpdatedAt": ""
+    },
     {
       "id": "youtube|YGRGs890HnM",
       "videoId": "YGRGs890HnM",

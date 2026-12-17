@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-17T17:12:04+09:00",
+  "updatedAt": "2026-12-17T18:12:06+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-17",
+      "tag": "YouTube",
+      "title": "【大喜利】寿司屋が作ったラブソング【大喜る人たち1316問目】",
+      "comment": "※中野さん出演",
+      "url": "https://youtu.be/ptn3UQPkKz4?si=3ZUG5FYOJk6mpzSX",
+      "channelName": "大喜る人たち〈大喜利動画〉"
+    },
     {
       "date": "2026-12-17",
       "tag": "Instagram",
