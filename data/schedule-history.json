@@ -3209,6 +3209,40 @@
       ]
     },
     {
+      "date": "2027-01-14",
+      "day": "木",
+      "startTime": "21:00",
+      "endTime": "22:00",
+      "tag": "公演情報",
+      "title": "どうしたんだよ、デイビット！",
+      "comment": "※中野さんのみ出演",
+      "place": "神保町よしもと漫才劇場（東京都）",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%93%E3%81%A0%E3%82%88%E3%80%81%E3%83%87%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%EF%BC%81&from=2027-01-14&to=2027-01-14&prefectures=0&genre=0&search_type=form",
+      "openTime": "20:45",
+      "ticketSales": [
+        {
+          "type": "抽選販売",
+          "label": "FANY IDプレミアムメンバー抽選先行",
+          "startAt": "2026-11-25T11:00:00+09:00",
+          "endAt": "2026-11-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%93%E3%81%A0%E3%82%88%E3%80%81%E3%83%87%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%EF%BC%81&from=2027-01-14&to=2027-01-14&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "抽選販売",
+          "label": "FANY IDメンバー抽選先行",
+          "startAt": "2026-11-25T11:00:00+09:00",
+          "endAt": "2026-11-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%93%E3%81%A0%E3%82%88%E3%80%81%E3%83%87%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%EF%BC%81&from=2027-01-14&to=2027-01-14&prefectures=0&genre=0&search_type=form"
+        }
+      ],
+      "links": [
+        {
+          "title": "FANY Online Ticket",
+          "url": "https://online-ticket.yoshimoto.co.jp/products/%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%93%E3%81%A0%E3%82%88-%E3%83%87%E3%82%A4%E3%83%93%E3%83%83%E3%83%88-1-14-21-00"
+        }
+      ]
+    },
+    {
       "date": "2027-01-15",
       "day": "金",
       "startTime": "14:30",
