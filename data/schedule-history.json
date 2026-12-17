@@ -2921,6 +2921,41 @@
       "comment": "※ヤスさんのみ出演"
     },
     {
+      "date": "2027-01-05",
+      "day": "火",
+      "startTime": "21:00",
+      "endTime": "22:00",
+      "tag": "公演情報",
+      "title": "1人芸",
+      "comment": "※中野さんのみ出演",
+      "place": "渋谷よしもと漫才劇場（東京都）",
+      "url": "https://ticket.fany.lol/search/event?keywords=1%E4%BA%BA%E8%8A%B8&from=2027-01-05&to=2027-01-05&prefectures=0&genre=0&search_type=form",
+      "openTime": "20:45",
+      "ticketSales": [
+        {
+          "type": "抽選販売",
+          "label": "FANY IDプレミアムメンバー抽選先行",
+          "startAt": "2026-11-25T11:00:00+09:00",
+          "endAt": "2026-11-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=1%E4%BA%BA%E8%8A%B8&from=2027-01-05&to=2027-01-05&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "抽選販売",
+          "label": "FANY IDメンバー抽選先行",
+          "startAt": "2026-11-25T11:00:00+09:00",
+          "endAt": "2026-11-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=1%E4%BA%BA%E8%8A%B8&from=2027-01-05&to=2027-01-05&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "一般販売",
+          "label": "一般販売",
+          "startAt": "2026-12-05T10:00:00+09:00",
+          "endAt": "",
+          "url": "https://ticket.fany.lol/search/event?keywords=1%E4%BA%BA%E8%8A%B8&from=2027-01-05&to=2027-01-05&prefectures=0&genre=0&search_type=form"
+        }
+      ]
+    },
+    {
       "date": "2027-01-06",
       "day": "水",
       "startTime": "19:30",
