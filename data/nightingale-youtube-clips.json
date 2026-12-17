@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:12:06+09:00",
+  "updatedAt": "2026-12-17T19:07:48+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|anNAv9id-Sk",
+      "videoId": "anNAv9id-Sk",
+      "kind": "video",
+      "channelName": "中野なかるてぃん状態",
+      "channelType": "nakano_personal",
+      "channelUrl": "https://www.youtube.com/channel/UCOAIDhwB1GIbAVl35Vj_aIQ",
+      "channelId": "UCOAIDhwB1GIbAVl35Vj_aIQ",
+      "title": "【優しさ】令和ロマンに楽屋を思い出させてあげた",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=anNAv9id-Sk",
+      "viewCount": 55,
+      "durationSeconds": 1034,
+      "duration": "17:14",
+      "uploadDate": "2026-12-17",
+      "firstSeenAt": "2026-12-17T19:07:48+09:00",
+      "lastStatsUpdatedAt": "2026-12-17T19:07:48+09:00"
+    },
     {
       "id": "youtube|ptn3UQPkKz4",
       "videoId": "ptn3UQPkKz4",

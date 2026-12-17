@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-17T18:12:06+09:00",
+  "updatedAt": "2026-12-17T19:07:48+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-17",
+      "tag": "YouTube",
+      "title": "【優しさ】令和ロマンに楽屋を思い出させてあげた",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=anNAv9id-Sk",
+      "channelName": "中野なかるてぃん状態"
+    },
     {
       "date": "2026-12-17",
       "tag": "YouTube",
