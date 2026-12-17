@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:07:48+09:00",
+  "updatedAt": "2026-12-18T00:02:05+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -4705,47 +4705,6 @@
       "comment": "※1:11:41〜終了くん出演",
       "place": "その他配信イベント",
       "url": "https://online-ticket.yoshimoto.co.jp/products/naruchan-261215"
-    },
-    {
-      "date": "2026-12-17",
-      "day": "木",
-      "startTime": "21:00",
-      "endTime": "22:00",
-      "tag": "公演情報",
-      "title": "22期同期ライブ2026反省会～狩野が査定します～",
-      "comment": "※中野さんのみ出演",
-      "place": "渋谷よしもと漫才劇場（東京都）",
-      "url": "https://ticket.fany.lol/search/event?keywords=22%E6%9C%9F%E5%90%8C%E6%9C%9F%E3%83%A9%E3%82%A4%E3%83%962026%E5%8F%8D%E7%9C%81%E4%BC%9A%EF%BD%9E%E7%8B%A9%E9%87%8E%E3%81%8C%E6%9F%BB%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%99%EF%BD%9E&from=2026-12-17&to=2026-12-17&prefectures=0&genre=0&search_type=form",
-      "openTime": "20:45",
-      "ticketSales": [
-        {
-          "type": "抽選販売",
-          "label": "FANY IDプレミアムメンバー抽選先行",
-          "startAt": "2026-10-25T11:00:00+09:00",
-          "endAt": "2026-10-28T11:00:00+09:00",
-          "url": "https://ticket.fany.lol/search/event?keywords=22%E6%9C%9F%E5%90%8C%E6%9C%9F%E3%83%A9%E3%82%A4%E3%83%962026%E5%8F%8D%E7%9C%81%E4%BC%9A%EF%BD%9E%E7%8B%A9%E9%87%8E%E3%81%8C%E6%9F%BB%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%99%EF%BD%9E&from=2026-12-17&to=2026-12-17&prefectures=0&genre=0&search_type=form"
-        },
-        {
-          "type": "抽選販売",
-          "label": "FANY IDメンバー抽選先行",
-          "startAt": "2026-10-25T11:00:00+09:00",
-          "endAt": "2026-10-28T11:00:00+09:00",
-          "url": "https://ticket.fany.lol/search/event?keywords=22%E6%9C%9F%E5%90%8C%E6%9C%9F%E3%83%A9%E3%82%A4%E3%83%962026%E5%8F%8D%E7%9C%81%E4%BC%9A%EF%BD%9E%E7%8B%A9%E9%87%8E%E3%81%8C%E6%9F%BB%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%99%EF%BD%9E&from=2026-12-17&to=2026-12-17&prefectures=0&genre=0&search_type=form"
-        },
-        {
-          "type": "一般販売",
-          "label": "一般販売",
-          "startAt": "2026-11-05T10:00:00+09:00",
-          "endAt": "",
-          "url": "https://ticket.fany.lol/search/event?keywords=22%E6%9C%9F%E5%90%8C%E6%9C%9F%E3%83%A9%E3%82%A4%E3%83%962026%E5%8F%8D%E7%9C%81%E4%BC%9A%EF%BD%9E%E7%8B%A9%E9%87%8E%E3%81%8C%E6%9F%BB%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%99%EF%BD%9E&from=2026-12-17&to=2026-12-17&prefectures=0&genre=0&search_type=form"
-        }
-      ],
-      "links": [
-        {
-          "title": "FANY Online Ticket",
-          "url": "https://online-ticket.yoshimoto.co.jp/products/22期同期ライブ2026反省会-狩野が査定します-12-17-21-00"
-        }
-      ]
     },
     {
       "date": "2026-12-19",
