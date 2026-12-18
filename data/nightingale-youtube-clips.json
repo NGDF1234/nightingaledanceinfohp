@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:07:48+09:00",
+  "updatedAt": "2026-12-18T19:32:46+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|2IjxkMZTRqs",
+      "videoId": "2IjxkMZTRqs",
+      "kind": "video",
+      "channelName": "ナイチンゲールダンスチャンネル",
+      "channelType": "combo_official",
+      "channelUrl": "https://www.youtube.com/@nightingaledance",
+      "channelId": "UCK_5obaQBnlzrRnVN7G6yrA",
+      "title": "【M!LK】90点以上とれなかったら罰ゲーム！カラオケタッグバトル！【Official髭男dism】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=2IjxkMZTRqs",
+      "viewCount": 297,
+      "durationSeconds": 2800,
+      "duration": "46:40",
+      "uploadDate": "2026-12-18",
+      "firstSeenAt": "2026-12-18T19:32:46+09:00",
+      "lastStatsUpdatedAt": "2026-12-18T19:32:46+09:00"
+    },
     {
       "id": "youtube|anNAv9id-Sk",
       "videoId": "anNAv9id-Sk",
