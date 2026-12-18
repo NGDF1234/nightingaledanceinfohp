@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:32:46+09:00",
+  "updatedAt": "2026-12-18T22:32:40+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -44,6 +44,24 @@
       "uploadDate": "2026-12-18",
       "firstSeenAt": "2026-12-18T19:32:46+09:00",
       "lastStatsUpdatedAt": "2026-12-18T19:32:46+09:00"
+    },
+    {
+      "id": "youtube|6LuUNiL-Nqg",
+      "videoId": "6LuUNiL-Nqg",
+      "kind": "video",
+      "channelName": "カフェちゃん",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UC8vehpovTwnYFwjf3NxYVDw",
+      "channelId": "UC8vehpovTwnYFwjf3NxYVDw",
+      "title": "海賊バレエ当日、本番前と本番後の様子をお届け",
+      "comment": "※6:55〜中野さん出演",
+      "url": "https://www.youtube.com/watch?v=6LuUNiL-Nqg",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-18",
+      "firstSeenAt": "2026-12-18T22:32:40+09:00",
+      "lastStatsUpdatedAt": ""
     },
     {
       "id": "youtube|anNAv9id-Sk",

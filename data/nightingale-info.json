@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-18T19:32:46+09:00",
+  "updatedAt": "2026-12-18T22:32:40+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-18",
+      "tag": "YouTube",
+      "title": "海賊バレエ当日、本番前と本番後の様子をお届け",
+      "comment": "※6:55〜中野さん出演",
+      "url": "https://youtu.be/6LuUNiL-Nqg?si=-_WMFFLGhWqo0QOo",
+      "channelName": "カフェちゃん"
+    },
     {
       "date": "2026-12-18",
       "tag": "YouTube",
