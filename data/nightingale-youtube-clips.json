@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:52:03+09:00",
+  "updatedAt": "2026-12-19T23:57:20+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -44,6 +44,24 @@
       "uploadDate": "2026-12-19",
       "firstSeenAt": "2026-12-19T22:28:47+09:00",
       "lastStatsUpdatedAt": "2026-12-19T22:28:47+09:00"
+    },
+    {
+      "id": "youtube|qpvKQObNY2I",
+      "videoId": "qpvKQObNY2I",
+      "kind": "video",
+      "channelName": "official令和ロマン【公式】",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCEz6Z7EgtSi-rPes-SIKJEg",
+      "channelId": "UCEz6Z7EgtSi-rPes-SIKJEg",
+      "title": "【大激闘】最終戦にふさわしいスペシャルゲスト参戦！「エントリーナンバーバトラー2026 THE FINAL」【令和ロマン】",
+      "comment": "※コンビ出演",
+      "url": "https://www.youtube.com/watch?v=qpvKQObNY2I",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-19",
+      "firstSeenAt": "2026-12-19T23:57:20+09:00",
+      "lastStatsUpdatedAt": ""
     },
     {
       "id": "youtube|ALZzxDIi324",
