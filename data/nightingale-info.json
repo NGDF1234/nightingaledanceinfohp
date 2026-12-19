@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-19T10:02:34+09:00",
+  "updatedAt": "2026-12-19T13:17:03+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-19",
+      "tag": "Instagram",
+      "title": "Instagram",
+      "comment": "アカウント名: 中野なかるてぃん",
+      "url": "https://www.instagram.com/stories/nakalthyn/4055317850888371868?utm_source=ig_story_item_share&gwpx=eWhubXA1eHVwa3dh"
+    },
     {
       "date": "2026-12-18",
       "tag": "Instagram",
