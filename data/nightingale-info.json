@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-19T21:27:40+09:00",
+  "updatedAt": "2026-12-19T22:28:47+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-19",
+      "tag": "YouTube",
+      "title": "吉本から追い出して優秀な若手の芽を摘みたい",
+      "comment": "※中野さんが電話出演",
+      "url": "https://www.youtube.com/watch?v=FBpR2AHjrYU",
+      "channelName": "山添ノ国"
+    },
     {
       "date": "2026-12-19",
       "tag": "YouTube",

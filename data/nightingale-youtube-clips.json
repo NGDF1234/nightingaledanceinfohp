@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:32:40+09:00",
+  "updatedAt": "2026-12-19T22:28:47+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|FBpR2AHjrYU",
+      "videoId": "FBpR2AHjrYU",
+      "kind": "video",
+      "channelName": "山添ノ国",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCaFDQ81sJqKzZA6FJdHyejQ",
+      "channelId": "UCaFDQ81sJqKzZA6FJdHyejQ",
+      "title": "吉本から追い出して優秀な若手の芽を摘みたい",
+      "comment": "※中野さんが電話出演",
+      "url": "https://www.youtube.com/watch?v=FBpR2AHjrYU",
+      "viewCount": 20955,
+      "durationSeconds": 1108,
+      "duration": "18:28",
+      "uploadDate": "2026-12-19",
+      "firstSeenAt": "2026-12-19T22:28:47+09:00",
+      "lastStatsUpdatedAt": "2026-12-19T22:28:47+09:00"
+    },
     {
       "id": "youtube|2IjxkMZTRqs",
       "videoId": "2IjxkMZTRqs",
