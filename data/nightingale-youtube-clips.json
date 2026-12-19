@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:28:47+09:00",
+  "updatedAt": "2026-12-19T23:52:03+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -44,6 +44,24 @@
       "uploadDate": "2026-12-19",
       "firstSeenAt": "2026-12-19T22:28:47+09:00",
       "lastStatsUpdatedAt": "2026-12-19T22:28:47+09:00"
+    },
+    {
+      "id": "youtube|ALZzxDIi324",
+      "videoId": "ALZzxDIi324",
+      "kind": "video",
+      "channelName": "大喜る人たち〈大喜利動画〉",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCv1NhXce8pEWRscUPL4aSTQ",
+      "channelId": "UCv1NhXce8pEWRscUPL4aSTQ",
+      "title": "【クソお題大喜利】「おじさんが右に曲がりました。なぜ？」＆「すらせ？」【大喜る人たち1317＆1318問目】",
+      "comment": "※中野さん出演",
+      "url": "https://www.youtube.com/watch?v=ALZzxDIi324",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-19",
+      "firstSeenAt": "2026-12-19T23:52:03+09:00",
+      "lastStatsUpdatedAt": ""
     },
     {
       "id": "youtube|2IjxkMZTRqs",
