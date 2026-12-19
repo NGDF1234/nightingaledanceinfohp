@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-19T15:02:12+09:00",
+  "updatedAt": "2026-12-19T21:27:40+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-19",
+      "tag": "YouTube",
+      "title": "#36「なかるてぃん舐められすぎ問題」【ナイチンゲールダンスのもうきてるラジオ】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=CEQytOybL78",
+      "channelName": "文化シヤッターpresentsナイチンゲールダンスのもうきてるラジオ【CBCラジオ】",
+      "media": "CBCラジオ"
+    },
     {
       "date": "2026-12-19",
       "tag": "Instagram",
