@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-19T22:28:47+09:00",
+  "updatedAt": "2026-12-19T22:32:10+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-19",
+      "tag": "YouTube",
+      "title": "【第50回】ド桜のジャスタニ！2026.12.19",
+      "comment": "※ 07:39-08:33中野さんのお名前出てます",
+      "url": "https://youtu.be/K1gwLVwhW1Q?si=8aC3vLabpq4ZZ21d",
+      "channelName": "ド桜の満開ちゅーぶ"
+    },
     {
       "date": "2026-12-19",
       "tag": "YouTube",
