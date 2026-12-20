@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:27:11+09:00",
+  "updatedAt": "2026-12-21T00:02:22+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -4810,55 +4810,6 @@
       "url": "https://online-ticket.yoshimoto.co.jp/products/naruchan-261215"
     },
     {
-      "date": "2026-12-20",
-      "day": "日",
-      "startTime": "12:00",
-      "endTime": "14:00",
-      "tag": "公演情報",
-      "title": "よしもとお笑いレストラン",
-      "comment": "",
-      "place": "よしもと道頓堀シアター",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%81%8A%E7%AC%91%E3%81%84%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3&from=2026-12-20&to=2026-12-20&prefectures=0&genre=0&search_type=form",
-      "openTime": "11:30",
-      "ticketSales": [
-        {
-          "type": "一般販売",
-          "label": "一般販売",
-          "startAt": "2026-11-04T10:00:00+09:00",
-          "endAt": "",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%88%E3%81%97%E3%82%82%E3%81%A8%E3%81%8A%E7%AC%91%E3%81%84%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3&from=2026-12-20&to=2026-12-20&prefectures=0&genre=0&search_type=form"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "day": "日",
-      "startTime": "16:30",
-      "endTime": "17:30",
-      "tag": "公演情報",
-      "title": "中野なかるてぃん単独ライブ「てぃん独ライブ」in 大阪",
-      "comment": "",
-      "place": "よしもと道頓堀シアター",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E4%B8%AD%E9%87%8E%E3%81%AA%E3%81%8B%E3%82%8B%E3%81%A6%E3%81%83%E3%82%93%E5%8D%98%E7%8B%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8C%E3%81%A6%E3%81%83%E3%82%93%E7%8B%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8Din%20%E5%A4%A7%E9%98%AA&from=2026-12-20&to=2026-12-20&prefectures=0&genre=0&search_type=form",
-      "openTime": "16:15",
-      "ticketSales": [
-        {
-          "type": "抽選販売",
-          "label": "先行受付",
-          "startAt": "2026-11-18T11:00:00+09:00",
-          "endAt": "2026-11-20T11:00:00+09:00",
-          "url": "https://dotonbori.yoshimoto.co.jp/schedule/?id=23852"
-        },
-        {
-          "type": "一般販売",
-          "label": "一般販売",
-          "startAt": "2026-11-23T10:00:00+09:00",
-          "endAt": "",
-          "url": "https://dotonbori.yoshimoto.co.jp/schedule/?id=23852"
-        }
-      ]
-    },
-    {
       "date": "2026-12-21",
       "day": "月",
       "startTime": "19:00",
@@ -5957,6 +5908,28 @@
     },
     {
       "date": "2027-06-12",
+      "day": "土",
+      "startTime": "09:25",
+      "endTime": "10:15",
+      "tag": "テレビ",
+      "title": "Vタイムズ",
+      "comment": "",
+      "place": "長崎国際テレビ（NIB）",
+      "url": "https://www.nib.jp/tv/vtimes/"
+    },
+    {
+      "date": "2027-06-19",
+      "day": "土",
+      "startTime": "00:00",
+      "endTime": "00:30",
+      "tag": "ラジオ",
+      "title": "文化シヤッターpresents ナイチンゲールダンスのもうきてるラジオ",
+      "comment": "",
+      "place": "CBCラジオ",
+      "url": "https://hicbc.com/radio/nightin/"
+    },
+    {
+      "date": "2027-06-19",
       "day": "土",
       "startTime": "09:25",
       "endTime": "10:15",
