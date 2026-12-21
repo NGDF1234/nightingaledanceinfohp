@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-21T17:17:04+09:00",
+  "updatedAt": "2026-12-21T20:07:31+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-21",
+      "tag": "YouTube",
+      "title": "クイズ】コンビで常識クイズ対決したら白熱した【ナイチンゲールダンス】 youtu.be/o3LC6GtkYRU pic.x.com/nczJkvw0PI",
+      "comment": "クイズ】コンビで常識クイズ対決したら白熱した【ナイチンゲールダンス】",
+      "url": "https://www.youtube.com/watch?v=o3LC6GtkYRU",
+      "channelName": "ヤス",
+      "links": [
+        {
+          "title": "YouTube",
+          "url": "https://youtu.be/o3LC6GtkYRU"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "tag": "Instagram",
