@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:02:30+09:00",
+  "updatedAt": "2026-12-21T21:52:20+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|v90Qgz5bSss",
+      "videoId": "v90Qgz5bSss",
+      "kind": "video",
+      "channelName": "ナルちゃんch_2",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCBsqfG9OT4K147OrWXWeh5g",
+      "channelId": "UCBsqfG9OT4K147OrWXWeh5g",
+      "title": "今一番メロい男 降臨＿＿＿＿＿＿【終了くん】【顔やばい】【やべぇよ顔…】",
+      "comment": "※終了くん出演",
+      "url": "https://www.youtube.com/watch?v=v90Qgz5bSss",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-21",
+      "firstSeenAt": "2026-12-21T21:52:20+09:00",
+      "lastStatsUpdatedAt": ""
+    },
     {
       "id": "youtube|FBpR2AHjrYU",
       "videoId": "FBpR2AHjrYU",
