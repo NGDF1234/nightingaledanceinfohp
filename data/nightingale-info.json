@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-23T18:12:16+09:00",
+  "updatedAt": "2026-12-23T23:37:04+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-23",
+      "tag": "Instagram",
+      "title": "Instagram",
+      "comment": "アカウント名: ヤス ナイチンゲールダンス",
+      "url": "https://www.instagram.com/stories/yasukg1/4058518994582753978?utm_source=ig_story_item_share&gwpx=dzNyMGN2eXpkY2lk"
+    },
     {
       "date": "2026-12-23",
       "tag": "公演情報",
