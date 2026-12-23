@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-23T09:57:22+09:00",
+  "updatedAt": "2026-12-23T10:02:05+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-23",
+      "tag": "公演情報",
+      "title": "笑いと健康プロジェクトpresents ワラケンカラオケライブ",
+      "comment": "※中野さんのみ出演",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%91%E3%81%84%E3%81%A8%E5%81%A5%E5%BA%B7%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88presents%20%E3%83%AF%E3%83%A9%E3%82%B1%E3%83%B3%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1%E3%83%A9&from=2027-01-11&to=2027-01-11&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2027-01-11",
+      "day": "月",
+      "openTime": "18:00",
+      "startTime": "18:30",
+      "endTime": "20:00",
+      "place": "よしもと幕張イオンモール劇場（千葉県）",
+      "ticketSales": [
+        {
+          "type": "一般販売",
+          "label": "一般販売",
+          "startAt": "2026-12-24T11:00:00+09:00",
+          "endAt": "",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%91%E3%81%84%E3%81%A8%E5%81%A5%E5%BA%B7%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88presents%20%E3%83%AF%E3%83%A9%E3%82%B1%E3%83%B3%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1%E3%83%A9&from=2027-01-11&to=2027-01-11&prefectures=0&genre=0&search_type=form"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "tag": "ラジオ",
@@ -5286,6 +5308,27 @@
           "startAt": "2026-12-14T11:00:00+09:00",
           "endAt": "",
           "url": "https://ticket.fany.lol/search/event?keywords=%E3%83%AF%E3%83%A9%E3%82%B1%E3%83%B3%E4%BD%93%E9%A8%93%E3%82%AF%E3%83%A9%E3%83%96SP%E3%80%8C%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%82%88%E3%81%86%21&from=2027-01-11&to=2027-01-11&prefectures=0&genre=0&search_type=form"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "day": "月",
+      "startTime": "18:30",
+      "endTime": "20:00",
+      "tag": "公演情報",
+      "title": "笑いと健康プロジェクトpresents ワラケンカラオケライブ",
+      "comment": "※中野さんのみ出演",
+      "place": "よしもと幕張イオンモール劇場（千葉県）",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%91%E3%81%84%E3%81%A8%E5%81%A5%E5%BA%B7%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88presents%20%E3%83%AF%E3%83%A9%E3%82%B1%E3%83%B3%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1%E3%83%A9&from=2027-01-11&to=2027-01-11&prefectures=0&genre=0&search_type=form",
+      "openTime": "18:00",
+      "ticketSales": [
+        {
+          "type": "一般販売",
+          "label": "一般販売",
+          "startAt": "2026-12-24T11:00:00+09:00",
+          "endAt": "",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%91%E3%81%84%E3%81%A8%E5%81%A5%E5%BA%B7%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88presents%20%E3%83%AF%E3%83%A9%E3%82%B1%E3%83%B3%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1%E3%83%A9&from=2027-01-11&to=2027-01-11&prefectures=0&genre=0&search_type=form"
         }
       ],
       "links": [
