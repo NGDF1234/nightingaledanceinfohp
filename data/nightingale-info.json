@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:37:04+09:00",
+  "updatedAt": "2026-12-24T11:02:05+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -6175,19 +6175,6 @@
   ],
   "regular": [],
   "ticketReminders": [
-    {
-      "id": "ticket_push_reminder|start|笑いと健康プロジェクトpresentsワラケンカラオケライブ|一般販売|202612241100",
-      "title": "笑いと健康プロジェクトpresents ワラケンカラオケライブ",
-      "ticketKind": "一般販売",
-      "ticketLabel": "一般販売",
-      "reminderType": "start",
-      "reminderLabel": "発売開始30分前",
-      "notifyAt": "2026-12-24T10:30:00+09:00",
-      "targetAt": "2026-12-24T11:00:00+09:00",
-      "startAt": "2026-12-24T11:00:00+09:00",
-      "endAt": "",
-      "url": "https://ticket.fany.lol/search/event?keywords=%E7%AC%91%E3%81%84%E3%81%A8%E5%81%A5%E5%BA%B7%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88presents%20%E3%83%AF%E3%83%A9%E3%82%B1%E3%83%B3%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1%E3%83%A9&from=2027-01-11&to=2027-01-11&prefectures=0&genre=0&search_type=form"
-    },
     {
       "id": "ticket_push_reminder|start|“側”だけで推理する人狼ゲムメタ考察人狼|fanyidプレミアムメンバ抽選先行|202612251100",
       "title": "“側”だけで推理する人狼ゲーム「メタ考察人狼」",
