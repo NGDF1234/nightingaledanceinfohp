@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:52:20+09:00",
+  "updatedAt": "2026-12-24T19:12:24+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|0bXrzhgbbdw",
+      "videoId": "0bXrzhgbbdw",
+      "kind": "video",
+      "channelName": "中野なかるてぃん状態",
+      "channelType": "nakano_personal",
+      "channelUrl": "https://www.youtube.com/channel/UCOAIDhwB1GIbAVl35Vj_aIQ",
+      "channelId": "UCOAIDhwB1GIbAVl35Vj_aIQ",
+      "title": "【歌】ももきゅん、フェアに戦おう【♡桃色片想い♡】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=0bXrzhgbbdw",
+      "viewCount": 102,
+      "durationSeconds": 500,
+      "duration": "8:20",
+      "uploadDate": "2026-12-24",
+      "firstSeenAt": "2026-12-24T19:12:24+09:00",
+      "lastStatsUpdatedAt": "2026-12-24T19:12:24+09:00"
+    },
     {
       "id": "youtube|jz3BQhHuNS4",
       "videoId": "jz3BQhHuNS4",

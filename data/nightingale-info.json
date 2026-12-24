@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-24T11:02:05+09:00",
+  "updatedAt": "2026-12-24T19:12:24+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-24",
+      "tag": "YouTube",
+      "title": "【歌】ももきゅん、フェアに戦おう【♡桃色片想い♡】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=0bXrzhgbbdw",
+      "channelName": "中野なかるてぃん状態"
+    },
     {
       "date": "2026-12-23",
       "tag": "Instagram",
