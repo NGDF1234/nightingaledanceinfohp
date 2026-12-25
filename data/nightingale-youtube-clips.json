@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:07:20+09:00",
+  "updatedAt": "2026-12-25T20:32:08+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -44,6 +44,24 @@
       "uploadDate": "2026-12-25",
       "firstSeenAt": "2026-12-25T20:07:20+09:00",
       "lastStatsUpdatedAt": "2026-12-25T20:07:20+09:00"
+    },
+    {
+      "id": "youtube|FZGR02BegP8",
+      "videoId": "FZGR02BegP8",
+      "kind": "video",
+      "channelName": "ナルちゃんch_2",
+      "channelType": "appearance",
+      "channelUrl": "https://www.youtube.com/channel/UCBsqfG9OT4K147OrWXWeh5g",
+      "channelId": "UCBsqfG9OT4K147OrWXWeh5g",
+      "title": "ナルちゃんが終了くんにやってほしいこと♡♡【終了松バーンして】",
+      "comment": "※終了くん出演",
+      "url": "https://www.youtube.com/watch?v=FZGR02BegP8",
+      "viewCount": 0,
+      "durationSeconds": 0,
+      "duration": "",
+      "uploadDate": "2026-12-25",
+      "firstSeenAt": "2026-12-25T20:32:08+09:00",
+      "lastStatsUpdatedAt": ""
     },
     {
       "id": "youtube|0bXrzhgbbdw",
