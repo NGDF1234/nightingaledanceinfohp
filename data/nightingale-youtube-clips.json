@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:32:06+09:00",
+  "updatedAt": "2026-12-25T20:07:20+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|b-be8sIV0jE",
+      "videoId": "b-be8sIV0jE",
+      "kind": "video",
+      "channelName": "ナイチンゲールダンスチャンネル",
+      "channelType": "combo_official",
+      "channelUrl": "https://www.youtube.com/@nightingaledance",
+      "channelId": "UCK_5obaQBnlzrRnVN7G6yrA",
+      "title": "【コラボ】令和ロマンとクリスマスパーティー【クリスマス】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=b-be8sIV0jE",
+      "viewCount": 304,
+      "durationSeconds": 1076,
+      "duration": "17:56",
+      "uploadDate": "2026-12-25",
+      "firstSeenAt": "2026-12-25T20:07:20+09:00",
+      "lastStatsUpdatedAt": "2026-12-25T20:07:20+09:00"
+    },
     {
       "id": "youtube|0bXrzhgbbdw",
       "videoId": "0bXrzhgbbdw",
