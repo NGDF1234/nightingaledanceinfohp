@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-26T00:02:18+09:00",
+  "updatedAt": "2026-12-26T00:37:07+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-26",
+      "tag": "公演情報",
+      "title": "やさしいズタイpresents『素敵渋谷九景 連夜』②「タインベーダーを攻略するのは俺達だ」と「超超超、超超超、超超超超超難問王決定戦 超タイ対全員」",
+      "comment": "",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2027-02-21",
+      "day": "日",
+      "openTime": "19:15",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "place": "渋谷よしもと漫才劇場",
+      "ticketSales": [
+        {
+          "type": "抽選販売",
+          "label": "FANY IDプレミアムメンバー抽選先行",
+          "startAt": "2026-12-26T11:00:00+09:00",
+          "endAt": "2026-12-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "抽選販売",
+          "label": "FANY IDメンバー抽選先行",
+          "startAt": "2026-12-26T11:00:00+09:00",
+          "endAt": "2026-12-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "一般販売",
+          "label": "一般販売",
+          "startAt": "2026-12-30T10:00:00+09:00",
+          "endAt": "",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
+        }
+      ],
+      "links": [
+        {
+          "title": "FANYチケット",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A0%E3%80%8C%E8%A6%8B&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "tag": "公演情報",
@@ -1471,11 +1513,11 @@
       "title": "Qさま!! 日本人が好きな戦国武将ランキングSP",
       "comment": "※中野さんのみ出演",
       "url": "https://www.tv-asahi.co.jp/qsama/next/",
-      "media": "テレビ朝日",
       "scheduleDate": "2026-12-21",
       "day": "月",
       "startTime": "19:00",
-      "endTime": "21:54"
+      "endTime": "21:54",
+      "media": "テレビ朝日"
     },
     {
       "date": "2026-11-15",
@@ -5971,7 +6013,7 @@
       "endTime": "18:45",
       "tag": "公演情報",
       "title": "やさしいズタイpresents『素敵渋谷九景 連夜』①「見すぎちゃダメよ も・じ・ば・ら・し」と「クイズ『なんで』のあと 歯入れたのに、再生数増えないのなんで～？？？」",
-      "comment": "※配信チケットに中野さんのお名前がありますが、チケットにはお名前がありません。",
+      "comment": "",
       "place": "渋谷よしもと漫才劇場",
       "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A0%E3%80%8C%E8%A6%8B&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form",
       "openTime": "16:30",
@@ -5997,7 +6039,59 @@
           "endAt": "",
           "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A0%E3%80%8C%E8%A6%8B&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
         }
+      ]
+    },
+    {
+      "date": "2027-02-21",
+      "day": "日",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "tag": "公演情報",
+      "title": "やさしいズタイpresents『素敵渋谷九景 連夜』②「タインベーダーを攻略するのは俺達だ」と「超超超、超超超、超超超超超難問王決定戦 超タイ対全員」",
+      "comment": "",
+      "place": "渋谷よしもと漫才劇場",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form",
+      "openTime": "19:15",
+      "ticketSales": [
+        {
+          "type": "抽選販売",
+          "label": "FANY IDプレミアムメンバー抽選先行",
+          "startAt": "2026-12-26T11:00:00+09:00",
+          "endAt": "2026-12-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "抽選販売",
+          "label": "FANY IDメンバー抽選先行",
+          "startAt": "2026-12-26T11:00:00+09:00",
+          "endAt": "2026-12-28T11:00:00+09:00",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "type": "一般販売",
+          "label": "一般販売",
+          "startAt": "2026-12-30T10:00:00+09:00",
+          "endAt": "",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
+        }
       ],
+      "links": [
+        {
+          "title": "FANYチケット",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A0%E3%80%8C%E8%A6%8B&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-21",
+      "day": "日",
+      "startTime": "19:30",
+      "endTime": "",
+      "tag": "公演情報",
+      "title": "やさしいズタイpresents『素敵渋谷九景 連夜』②「タインベーダーを攻略するのは俺達だ」と「超超超、超超超、超超超超超難問王決定戦 超タイ対全員」",
+      "comment": "※配信チケットに中野さんのお名前がありますが、チケットにはお名前がありません。",
+      "place": "渋谷よしもと漫才劇場 ⬇️",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form",
       "links": [
         {
           "title": "FANYチケット",
