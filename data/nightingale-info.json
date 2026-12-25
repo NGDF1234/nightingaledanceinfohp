@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:02:12+09:00",
+  "updatedAt": "2026-12-25T12:02:11+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -6192,6 +6192,19 @@
   "regular": [],
   "ticketReminders": [
     {
+      "id": "ticket_push_reminder|start|台本もらって即コントinルミネtheよしもと|fanyidメンバ抽選先行|202612261100",
+      "title": "台本もらって即コント inルミネtheよしもと",
+      "ticketKind": "抽選販売",
+      "ticketLabel": "FANY IDメンバー抽選先行",
+      "reminderType": "start",
+      "reminderLabel": "発売開始時刻",
+      "notifyAt": "2026-12-26T11:00:00+09:00",
+      "targetAt": "2026-12-26T11:00:00+09:00",
+      "startAt": "2026-12-26T11:00:00+09:00",
+      "endAt": "2026-12-28T11:00:00+09:00",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E5%8F%B0%E6%9C%AC%E3%82%82%E3%82%89%E3%81%A3%E3%81%A6%E5%8D%B3%E3%82%B3%E3%83%B3%E3%83%88%20in%E3%83%AB%E3%83%9F%E3%83%8Dthe%E3%82%88%E3%81%97%E3%82%82%E3%81%A8&from=2027-02-10&to=2027-02-10&prefectures=0&genre=0&search_type=form"
+    },
+    {
       "id": "ticket_push_reminder|end|“側”だけで推理する人狼ゲムメタ考察人狼|fanyidプレミアムメンバ抽選先行|202612281100",
       "title": "“側”だけで推理する人狼ゲーム「メタ考察人狼」",
       "ticketKind": "抽選販売",
@@ -6216,6 +6229,32 @@
       "startAt": "2026-12-25T11:00:00+09:00",
       "endAt": "2026-12-28T11:00:00+09:00",
       "url": "https://ticket.fany.lol/search/event?keywords=%E2%80%9C%E5%81%B4%E2%80%9D%E3%81%A0%E3%81%91%E3%81%A7%E6%8E%A8%E7%90%86%E3%81%99%E3%82%8B%E4%BA%BA%E7%8B%BC%E3%82%B2%E3%83%BC%E3%83%A0%E3%80%8C%E3%83%A1%E3%82%BF%E8%80%83%E5%AF%9F%E4%BA%BA%E7%8B%BC%E3%80%8D&from=2027-02-01&to=2027-02-01&prefectures=0&genre=0&search_type=form"
+    },
+    {
+      "id": "ticket_push_reminder|end|台本もらって即コントinルミネtheよしもと|fanyidメンバ抽選先行|202612281100",
+      "title": "台本もらって即コント inルミネtheよしもと",
+      "ticketKind": "抽選販売",
+      "ticketLabel": "FANY IDメンバー抽選先行",
+      "reminderType": "end",
+      "reminderLabel": "受付終了30分前",
+      "notifyAt": "2026-12-28T10:30:00+09:00",
+      "targetAt": "2026-12-28T11:00:00+09:00",
+      "startAt": "2026-12-26T11:00:00+09:00",
+      "endAt": "2026-12-28T11:00:00+09:00",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E5%8F%B0%E6%9C%AC%E3%82%82%E3%82%89%E3%81%A3%E3%81%A6%E5%8D%B3%E3%82%B3%E3%83%B3%E3%83%88%20in%E3%83%AB%E3%83%9F%E3%83%8Dthe%E3%82%88%E3%81%97%E3%82%82%E3%81%A8&from=2027-02-10&to=2027-02-10&prefectures=0&genre=0&search_type=form"
+    },
+    {
+      "id": "ticket_push_reminder|start|台本もらって即コントinルミネtheよしもと|一般販売|202612301000",
+      "title": "台本もらって即コント inルミネtheよしもと",
+      "ticketKind": "一般販売",
+      "ticketLabel": "一般販売",
+      "reminderType": "start",
+      "reminderLabel": "発売開始30分前",
+      "notifyAt": "2026-12-30T09:30:00+09:00",
+      "targetAt": "2026-12-30T10:00:00+09:00",
+      "startAt": "2026-12-30T10:00:00+09:00",
+      "endAt": "",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E5%8F%B0%E6%9C%AC%E3%82%82%E3%82%89%E3%81%A3%E3%81%A6%E5%8D%B3%E3%82%B3%E3%83%B3%E3%83%88%20in%E3%83%AB%E3%83%9F%E3%83%8Dthe%E3%82%88%E3%81%97%E3%82%82%E3%81%A8&from=2027-02-10&to=2027-02-10&prefectures=0&genre=0&search_type=form"
     },
     {
       "id": "ticket_push_reminder|start|“側”だけで推理する人狼ゲムメタ考察人狼|一般販売|202701051000",
