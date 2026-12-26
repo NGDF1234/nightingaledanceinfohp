@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-26T12:07:07+09:00",
+  "updatedAt": "2026-12-26T18:42:10+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-26",
+      "tag": "テレビ",
+      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！ 新春プレッシャーSTUDY 東西対抗戦3時間SP！",
+      "comment": "新春プレッシャーSTUDY 東西対抗戦3時間SP！\n※中野さんのみ出演",
+      "url": "https://www.tv-asahi.co.jp/qsama/",
+      "media": "テレビ朝日",
+      "scheduleDate": "2027-01-04",
+      "day": "月",
+      "startTime": "19:00",
+      "links": [
+        {
+          "title": "",
+          "url": "https://tv-asahi.co.jp/qsama/next/"
+        },
+        {
+          "title": "",
+          "url": "https://www.tv-asahi.co.jp/qsama/next/"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "tag": "公演情報",
@@ -27,6 +48,28 @@
           "startAt": "2026-12-27T10:00:00+09:00",
           "endAt": "2027-01-13T23:59:00+09:00",
           "url": "https://ticket.fany.lol/search/event?keywords=R-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA2027%202%E5%9B%9E%E6%88%A6&from=2027-01-14&to=2027-01-14&prefectures=0&genre=0&search_type=form"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "公演情報",
+      "title": "R-1グランプリ2027 2回戦",
+      "comment": "※中野さん出演\n※中野さんのみ出演",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E6%9D%B1%E4%BA%AC%202%E5%9B%9E%E6%88%A6%201%2F14%EF%BC%88%E6%9C%A8%EF%BC%89%E9%9B%B75656%E4%BC%9A%E9%A4%A8%20%E3%81%A8%E3%81%8D%E3%82%8F%E3%83%9B%E3%83%BC%E3%83%AB&from=2026-01-14&to=2026-01-14&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2026-01-14",
+      "day": "水",
+      "openTime": "10:40",
+      "startTime": "11:00",
+      "place": "雷5656会館 ときわホール",
+      "links": [
+        {
+          "title": "FANYチケット",
+          "url": "https://ticket.fany.lol/search/event?keywords=R-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA2027%202%E5%9B%9E%E6%88%A6&from=2027-01-14&to=2027-01-14&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "title": "FANYチケット",
+          "url": "https://ticket.fany.lol/search/event?keywords=R-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA2027%E3%80%802%E5%9B%9E%E6%88%A6&from=2027%2F01%2F14%28%E6%9C%A8%29&to=2027%2F01%2F14%28%E6%9C%A8%29&prefectures=0&genre=0&search_type=formR-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA2027%202%E5%9B%9E%E6%88%A6"
         }
       ]
     },
@@ -5357,6 +5400,27 @@
         {
           "title": "FANY Online Ticket",
           "url": "https://online-ticket.yoshimoto.co.jp/products/bentendo-direct-4-1-2-21-00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "day": "月",
+      "startTime": "19:00",
+      "endTime": "",
+      "tag": "テレビ",
+      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！",
+      "comment": "新春プレッシャーSTUDY 東西対抗戦3時間SP！\n※中野さんのみ出演",
+      "place": "テレビ朝日",
+      "url": "https://www.tv-asahi.co.jp/qsama/",
+      "links": [
+        {
+          "title": "",
+          "url": "https://tv-asahi.co.jp/qsama/next/"
+        },
+        {
+          "title": "",
+          "url": "https://www.tv-asahi.co.jp/qsama/next/"
         }
       ]
     },
