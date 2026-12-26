@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:07:23+09:00",
+  "updatedAt": "2026-12-26T19:47:09+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -21,10 +21,6 @@
       "day": "月",
       "startTime": "19:00",
       "links": [
-        {
-          "title": "",
-          "url": "https://tv-asahi.co.jp/qsama/next/"
-        },
         {
           "title": "",
           "url": "https://www.tv-asahi.co.jp/qsama/next/"
@@ -1603,14 +1599,14 @@
     {
       "date": "2026-11-15",
       "tag": "テレビ",
-      "title": "Qさま!! 日本人が好きな戦国武将ランキングSP",
+      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！ 新春プレッシャーSTUDY 東西対抗戦3時間SP！",
       "comment": "※中野さんのみ出演",
       "url": "https://www.tv-asahi.co.jp/qsama/next/",
+      "media": "テレビ朝日",
       "scheduleDate": "2026-12-21",
       "day": "月",
       "startTime": "19:00",
-      "endTime": "21:54",
-      "media": "テレビ朝日"
+      "endTime": "21:54"
     },
     {
       "date": "2026-11-15",
@@ -5422,10 +5418,6 @@
       "place": "テレビ朝日",
       "url": "https://www.tv-asahi.co.jp/qsama/",
       "links": [
-        {
-          "title": "",
-          "url": "https://tv-asahi.co.jp/qsama/next/"
-        },
         {
           "title": "",
           "url": "https://www.tv-asahi.co.jp/qsama/next/"
