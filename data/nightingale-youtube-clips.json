@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:32:08+09:00",
+  "updatedAt": "2026-12-26T19:07:23+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|6B_jltaIQjE",
+      "videoId": "6B_jltaIQjE",
+      "kind": "video",
+      "channelName": "中野なかるてぃん状態",
+      "channelType": "nakano_personal",
+      "channelUrl": "https://www.youtube.com/channel/UCOAIDhwB1GIbAVl35Vj_aIQ",
+      "channelId": "UCOAIDhwB1GIbAVl35Vj_aIQ",
+      "title": "椎名林檎寄席",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=6B_jltaIQjE",
+      "viewCount": 40,
+      "durationSeconds": 882,
+      "duration": "14:42",
+      "uploadDate": "2026-12-26",
+      "firstSeenAt": "2026-12-26T19:07:23+09:00",
+      "lastStatsUpdatedAt": "2026-12-26T19:07:23+09:00"
+    },
     {
       "id": "youtube|b-be8sIV0jE",
       "videoId": "b-be8sIV0jE",
