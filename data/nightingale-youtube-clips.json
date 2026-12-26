@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:07:23+09:00",
+  "updatedAt": "2026-12-26T20:07:20+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -44,6 +44,24 @@
       "uploadDate": "2026-12-26",
       "firstSeenAt": "2026-12-26T19:07:23+09:00",
       "lastStatsUpdatedAt": "2026-12-26T19:07:23+09:00"
+    },
+    {
+      "id": "youtube|vU6gZRLoyuU",
+      "videoId": "vU6gZRLoyuU",
+      "kind": "video",
+      "channelName": "ナイチンゲールダンスチャンネル",
+      "channelType": "combo_official",
+      "channelUrl": "https://www.youtube.com/@nightingaledance",
+      "channelId": "UCK_5obaQBnlzrRnVN7G6yrA",
+      "title": "【モバゲー】終了くんの黒歴史を植田さんに判定してもらった【ニュー速VIP】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=vU6gZRLoyuU",
+      "viewCount": 112,
+      "durationSeconds": 1556,
+      "duration": "25:56",
+      "uploadDate": "2026-12-26",
+      "firstSeenAt": "2026-12-26T20:07:20+09:00",
+      "lastStatsUpdatedAt": "2026-12-26T20:07:20+09:00"
     },
     {
       "id": "youtube|b-be8sIV0jE",
