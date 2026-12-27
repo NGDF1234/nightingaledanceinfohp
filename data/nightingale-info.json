@@ -1,7 +1,30 @@
 {
-  "updatedAt": "2026-12-27T10:02:05+09:00",
+  "updatedAt": "2026-12-27T12:42:14+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-27",
+      "tag": "公演情報",
+      "title": "こうふ亀屋座 PRESENTS FM FUJI エンタメ楽院×MUSiC HUNGRY WINTER JAM MUSIC, COMEDY, WINE & FOOD",
+      "comment": "KOTATSU LOUNGE（WINE＆FOOD）は11:00～19:00開催（入場無料）。\n※中野さんのみ出演",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%81%93%E3%81%86%E3%81%B5%E4%BA%80%E5%B1%8B%E5%BA%A7%20PRESENTS%20FM%20FUJI%20%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1%E6%A5%BD&from=2027-02-20&to=2027-02-20&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2027-02-20",
+      "day": "土",
+      "openTime": "14:30",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "place": "こうふ亀屋座",
+      "links": [
+        {
+          "title": "",
+          "url": "https://www1.fmfuji.jp/topics/1571/"
+        },
+        {
+          "title": "",
+          "url": "https://kofu-kameyaza.com/"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "tag": "YouTube",
@@ -6097,6 +6120,39 @@
       "comment": "",
       "place": "長崎国際テレビ（NIB）",
       "url": "https://www.nib.jp/tv/vtimes/"
+    },
+    {
+      "date": "2027-02-20",
+      "day": "土",
+      "startTime": "15:00",
+      "endTime": "",
+      "tag": "公演情報",
+      "title": "WINTER JAM",
+      "comment": "",
+      "place": "こうふ亀屋座",
+      "url": "https://www1.fmfuji.jp/topics/1571/"
+    },
+    {
+      "date": "2027-02-20",
+      "day": "土",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "tag": "イベント",
+      "title": "こうふ亀屋座 PRESENTS FM FUJI エンタメ楽院×MUSiC HUNGRY WINTER JAM MUSIC, COMEDY, WINE & FOOD",
+      "comment": "KOTATSU LOUNGE（WINE＆FOOD）は11:00～19:00開催（入場無料）。\n※中野さんのみ出演",
+      "place": "こうふ亀屋座",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%81%93%E3%81%86%E3%81%B5%E4%BA%80%E5%B1%8B%E5%BA%A7%20PRESENTS%20FM%20FUJI%20%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1%E6%A5%BD&from=2027-02-20&to=2027-02-20&prefectures=0&genre=0&search_type=form",
+      "openTime": "14:30",
+      "links": [
+        {
+          "title": "",
+          "url": "https://www1.fmfuji.jp/topics/1571/"
+        },
+        {
+          "title": "",
+          "url": "https://kofu-kameyaza.com/"
+        }
+      ]
     },
     {
       "date": "2027-02-21",
