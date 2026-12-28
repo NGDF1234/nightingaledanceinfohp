@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:07:25+09:00",
+  "updatedAt": "2026-12-29T01:02:11+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -229,12 +229,6 @@
           "endAt": "",
           "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
         }
-      ],
-      "links": [
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A0%E3%80%8C%E8%A6%8B&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
-        }
       ]
     },
     {
@@ -443,13 +437,13 @@
       "date": "2026-12-22",
       "tag": "ラジオ",
       "title": "いしいそうたろうのチューチューレディオ",
-      "comment": "※中野さん出演",
+      "comment": "※中野さん出演 いしいそうたろうのチューチューレディオ ※中野さん出演 2026/12/22 19:00 YBSラジオ YBSラジオ ※中野さん出演",
       "url": "https://radiko.jp/mobile/events/14365583",
-      "media": "YBSラジオ",
       "scheduleDate": "2026-12-22",
       "day": "火",
       "startTime": "19:00",
-      "endTime": "21:00"
+      "endTime": "21:00",
+      "media": "YBSラジオ"
     },
     {
       "date": "2026-12-21",
@@ -6322,16 +6316,6 @@
           "startAt": "2026-12-30T10:00:00+09:00",
           "endAt": "",
           "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%20%E3%80%8C%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E5%85%AB%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8D%20%E3%80%8A&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
-        }
-      ],
-      "links": [
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A0%E3%80%8C%E8%A6%8B&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
-        },
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
         }
       ]
     },
