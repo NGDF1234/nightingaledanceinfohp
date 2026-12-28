@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-28T18:32:05+09:00",
+  "updatedAt": "2026-12-28T20:07:25+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-28",
+      "tag": "YouTube",
+      "title": "【黒歴史】なかるてぃんの黒歴史がやばすぎた【オダウエダ】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=MPKPk3uM4To",
+      "channelName": "ナイチンゲールダンスチャンネル"
+    },
     {
       "date": "2026-12-27",
       "tag": "Instagram",

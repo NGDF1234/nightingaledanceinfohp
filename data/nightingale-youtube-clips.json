@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:02:20+09:00",
+  "updatedAt": "2026-12-28T20:07:25+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -27,6 +27,24 @@
     }
   ],
   "clips": [
+    {
+      "id": "youtube|MPKPk3uM4To",
+      "videoId": "MPKPk3uM4To",
+      "kind": "video",
+      "channelName": "ナイチンゲールダンスチャンネル",
+      "channelType": "combo_official",
+      "channelUrl": "https://www.youtube.com/@nightingaledance",
+      "channelId": "UCK_5obaQBnlzrRnVN7G6yrA",
+      "title": "【黒歴史】なかるてぃんの黒歴史がやばすぎた【オダウエダ】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=MPKPk3uM4To",
+      "viewCount": 111,
+      "durationSeconds": 601,
+      "duration": "10:01",
+      "uploadDate": "2026-12-28",
+      "firstSeenAt": "2026-12-28T20:07:25+09:00",
+      "lastStatsUpdatedAt": "2026-12-28T20:07:25+09:00"
+    },
     {
       "id": "youtube|6B_jltaIQjE",
       "videoId": "6B_jltaIQjE",
