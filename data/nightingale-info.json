@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:02:14+09:00",
+  "updatedAt": "2026-12-29T10:17:18+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -443,13 +443,13 @@
       "date": "2026-12-22",
       "tag": "ラジオ",
       "title": "いしいそうたろうのチューチューレディオ",
-      "comment": "※中野さん出演",
+      "comment": "※中野さん出演 いしいそうたろうのチューチューレディオ ※中野さん出演 2026/12/22 19:00 YBSラジオ YBSラジオ ※中野さん出演",
       "url": "https://radiko.jp/mobile/events/14365583",
-      "media": "YBSラジオ",
       "scheduleDate": "2026-12-22",
       "day": "火",
       "startTime": "19:00",
-      "endTime": "21:00"
+      "endTime": "21:00",
+      "media": "YBSラジオ"
     },
     {
       "date": "2026-12-21",
@@ -1664,6 +1664,18 @@
       "comment": "",
       "url": "https://www.youtube.com/watch?v=AXr78S7JREM",
       "channelName": "ナイチンゲールダンスチャンネル"
+    },
+    {
+      "date": "2026-11-15",
+      "tag": "公演情報",
+      "title": "ギャグを科学する60分スーパーギャグサイエンス",
+      "comment": "※中野さん出演",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%AE%E3%83%A3%E3%82%B0%E3%82%92%E7%A7%91%E5%AD%A6%E3%81%99%E3%82%8B60%E5%88%86%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AE%E3%83%A3%E3%82%B0%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9&from=2027-02-06&to=2027-02-06&prefectures=0&genre=0&search_type=form",
+      "scheduleDate": "2027-02-06",
+      "day": "土",
+      "openTime": "13:45",
+      "startTime": "14:00",
+      "place": "大塚ドリームシアター（東京都）"
     },
     {
       "date": "2026-11-15",
@@ -6103,6 +6115,28 @@
       "url": "https://www.nib.jp/tv/vtimes/"
     },
     {
+      "date": "2027-02-06",
+      "day": "土",
+      "startTime": "14:00",
+      "endTime": "",
+      "tag": "公演情報",
+      "title": "ギャグを科学する60分スーパーギャグサイエンス",
+      "comment": "※中野さん出演",
+      "place": "大塚ドリームシアター（東京都）",
+      "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%AE%E3%83%A3%E3%82%B0%E3%82%92%E7%A7%91%E5%AD%A6%E3%81%99%E3%82%8B60%E5%88%86%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AE%E3%83%A3%E3%82%B0%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9&from=2027-02-06&to=2027-02-06&prefectures=0&genre=0&search_type=form",
+      "openTime": "13:45",
+      "links": [
+        {
+          "title": "FANYチケット",
+          "url": "https://ticket.fany.lol/search/event?keywords=%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96&from=2026-10-10&to=2026-10-10&prefectures=0&genre=0&search_type=form"
+        },
+        {
+          "title": "FANY Online Ticket",
+          "url": "https://online-ticket.yoshimoto.co.jp/products/%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96-10-10-21-00"
+        }
+      ]
+    },
+    {
       "date": "2027-02-10",
       "day": "水",
       "startTime": "19:45",
@@ -6421,16 +6455,6 @@
           "startAt": "2027-01-05T10:00:00+09:00",
           "endAt": "",
           "url": "https://ticket.fany.lol/search/event?keywords=%E5%B9%95%E5%BC%B5%E5%9C%9F%E6%97%A5%E7%A5%9D%E3%83%8D%E3%82%BFSP15%E6%99%82&from=2027-02-28&to=2027-02-28&prefectures=0&genre=0&search_type=form"
-        }
-      ],
-      "links": [
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96&from=2026-10-10&to=2026-10-10&prefectures=0&genre=0&search_type=form"
-        },
-        {
-          "title": "FANY Online Ticket",
-          "url": "https://online-ticket.yoshimoto.co.jp/products/%E9%88%B4%E6%9C%A8%E3%83%90%E3%82%A4%E3%83%80%E3%83%B3%E6%BC%AB%E6%89%8D%E4%BF%AE%E8%A1%8C%E3%83%A9%E3%82%A4%E3%83%96-10-10-21-00"
         }
       ]
     },
