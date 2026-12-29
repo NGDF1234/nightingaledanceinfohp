@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-29T11:37:06+09:00",
+  "updatedAt": "2026-12-29T21:27:07+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-29",
+      "tag": "YouTube",
+      "title": "#37「奇妙なイタリアンコンカフェ」【ナイチンゲールダンスのもうきてるラジオ】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=KTGBa9VNnmU",
+      "channelName": "文化シヤッターpresentsナイチンゲールダンスのもうきてるラジオ【CBCラジオ】",
+      "media": "CBCラジオ"
+    },
     {
       "date": "2026-12-29",
       "tag": "Instagram",
