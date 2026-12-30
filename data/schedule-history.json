@@ -2900,6 +2900,28 @@
     {
       "date": "2027-01-01",
       "day": "金",
+      "startTime": "01:59",
+      "endTime": "06:00",
+      "tag": "テレビ",
+      "title": "フットンダ王決定戦2027",
+      "comment": "※中野さん出演",
+      "place": "中京テレビ",
+      "url": "https://www.ctv.co.jp/futtonda/"
+    },
+    {
+      "date": "2027-01-01",
+      "day": "金",
+      "startTime": "01:59",
+      "endTime": "",
+      "tag": "テレビ",
+      "title": "フットンダ王決定戦2027 ※中野さん出演",
+      "comment": "※中野さんのみ出演",
+      "place": "中京テレビ",
+      "url": "https://www.ctv.co.jp/futtonda/"
+    },
+    {
+      "date": "2027-01-01",
+      "day": "金",
       "startTime": "14:30",
       "endTime": "15:30",
       "tag": "テレビ",
