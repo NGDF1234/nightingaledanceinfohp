@@ -1,13 +1,43 @@
 {
-  "updatedAt": "2026-12-30T18:02:22+09:00",
+  "updatedAt": "2026-12-30T18:12:02+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-30",
+      "tag": "テレビ",
+      "title": "フットンダ王決定戦2027",
+      "comment": "※中野さん出演",
+      "url": "https://www.ctv.co.jp/futtonda/",
+      "media": "中京テレビ",
+      "scheduleDate": "2027-01-01",
+      "day": "金",
+      "startTime": "01:59",
+      "endTime": "06:00"
+    },
     {
       "date": "2026-12-30",
       "tag": "Instagram",
       "title": "Instagram",
       "comment": "アカウント名: 中野なかるてぃん",
       "url": "https://www.instagram.com/stories/nakalthyn/4063439483553683204?utm_source=ig_story_item_share&evlk=MWxlemVseHp3YnFxdg=="
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "テレビ",
+      "title": "フットンダ王決定戦2027",
+      "comment": "💫テレビ情報💫 📺番組名：フットンダ王決定戦2027 ※中野さん出演 📺媒体：中京テレビ 📅日時：2027/01/01 01:59〜06:00",
+      "url": "https://www.ctv.co.jp/futtonda/",
+      "media": "中京テレビ",
+      "scheduleDate": "2026-12-29",
+      "day": "火",
+      "startTime": "00:59",
+      "endTime": "01:59",
+      "links": [
+        {
+          "title": "X",
+          "url": "https://x.com/futtonda2013/status/2130392722204983581"
+        }
+      ]
     },
     {
       "date": "2026-12-29",
@@ -787,24 +817,6 @@
           "startAt": "2026-12-14T11:00:00+09:00",
           "endAt": "",
           "url": "https://ticket.fany.lol/search/event?keywords=%E3%83%AF%E3%83%A9%E3%82%B1%E3%83%B3%E4%BD%93%E9%A8%93%E3%82%AF%E3%83%A9%E3%83%96SP%E3%80%8C%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%82%88%E3%81%86%21&from=2027-01-11&to=2027-01-11&prefectures=0&genre=0&search_type=form"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "SNS",
-      "title": "X",
-      "comment": "フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 フットンダ王決定戦2027 ワイルドカード予選会 ※中野さんのみ出演 2026/12/29 00:59 中京テレビ 中京テレビ https://www.ctv.co.jp/futtonda/ https://www.ctv.co.jp/futtonda/ ※中野さんのみ出演",
-      "url": "https://www.ctv.co.jp/futtonda/",
-      "scheduleDate": "2026-12-29",
-      "day": "火",
-      "startTime": "00:59",
-      "endTime": "01:59",
-      "media": "中京テレビ",
-      "links": [
-        {
-          "title": "X",
-          "url": "https://x.com/futtonda2013/status/2130392722204983581"
         }
       ]
     },
@@ -5421,6 +5433,28 @@
           "url": "https://online-ticket.yoshimoto.co.jp/products/俺たち-大喜利部-12-30-18-45"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "day": "金",
+      "startTime": "01:59",
+      "endTime": "06:00",
+      "tag": "テレビ",
+      "title": "フットンダ王決定戦2027",
+      "comment": "※中野さん出演",
+      "place": "中京テレビ",
+      "url": "https://www.ctv.co.jp/futtonda/"
+    },
+    {
+      "date": "2027-01-01",
+      "day": "金",
+      "startTime": "01:59",
+      "endTime": "",
+      "tag": "テレビ",
+      "title": "フットンダ王決定戦2027 ※中野さん出演",
+      "comment": "※中野さんのみ出演",
+      "place": "中京テレビ",
+      "url": "https://www.ctv.co.jp/futtonda/"
     },
     {
       "date": "2027-01-02",
