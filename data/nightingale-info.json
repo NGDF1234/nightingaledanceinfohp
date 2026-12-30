@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-30T18:12:02+09:00",
+  "updatedAt": "2026-12-30T18:17:18+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-30",
+      "tag": "YouTube",
+      "title": "【じゃんたま】雀聖２への道",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=4W1sjrCqi0s",
+      "channelName": "終了くんチャンネル"
+    },
     {
       "date": "2026-12-30",
       "tag": "テレビ",
