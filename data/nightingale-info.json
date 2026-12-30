@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-30T23:27:22+09:00",
+  "updatedAt": "2026-12-30T23:42:16+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-30",
+      "tag": "テレビ",
+      "title": "年初メェースゴろくお正月SP 中野さん出演",
+      "comment": "中野さん出演",
+      "url": "https://www.uty.co.jp/sugoroku/2027sp.php",
+      "media": "UTYテレビ山梨",
+      "scheduleDate": "2027-01-01",
+      "day": "金",
+      "startTime": "17:00",
+      "endTime": "17:56",
+      "links": [
+        {
+          "title": "YouTube",
+          "url": "https://youtu.be/qp9spMV6V3w?si=jP_1Q0kfpuzCidCp"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "tag": "YouTube",
@@ -5471,6 +5489,23 @@
       "comment": "※中野さんのみ出演",
       "place": "中京テレビ",
       "url": "https://www.ctv.co.jp/futtonda/"
+    },
+    {
+      "date": "2027-01-01",
+      "day": "金",
+      "startTime": "17:00",
+      "endTime": "17:56",
+      "tag": "テレビ",
+      "title": "1. 年初メェースゴろくお正月SP",
+      "comment": "中野さん出演",
+      "place": "UTYテレビ山梨",
+      "url": "https://www.uty.co.jp/sugoroku/2027sp.php",
+      "links": [
+        {
+          "title": "YouTube",
+          "url": "https://youtu.be/qp9spMV6V3w?si=jP_1Q0kfpuzCidCp"
+        }
+      ]
     },
     {
       "date": "2027-01-02",
