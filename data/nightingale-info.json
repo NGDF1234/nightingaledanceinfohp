@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-31T00:02:05+09:00",
+  "updatedAt": "2026-12-31T00:07:06+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2026-12-31",
+      "tag": "YouTube",
+      "title": "【仲良し 4 組大集合】マユリカ・紅しょうが・たくろう・ビスケットブラザーズが Gemini とホームパーティーしてみた",
+      "comment": "※09:22〜10:05中野さんのお名前出てます。",
+      "url": "https://youtu.be/lFnvlemNjc4?si=EAO-Og18wr4Y9Q6W",
+      "channelName": "Google Japan"
+    },
     {
       "date": "2026-12-30",
       "tag": "テレビ",
