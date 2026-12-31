@@ -2949,6 +2949,23 @@
       ]
     },
     {
+      "date": "2027-01-01",
+      "day": "金",
+      "startTime": "17:00",
+      "endTime": "",
+      "tag": "テレビ",
+      "title": "年初メェースゴろくお正月SP 中野さん出演",
+      "comment": "",
+      "place": "UTYテレビ山梨",
+      "url": "https://www.uty.co.jp/sugoroku/2027sp.php",
+      "links": [
+        {
+          "title": "YouTube",
+          "url": "https://youtu.be/qp9spMV6V3w?si=jP_1Q0kfpuzCidCp"
+        }
+      ]
+    },
+    {
       "date": "2027-01-02",
       "day": "土",
       "startTime": "00:00",
