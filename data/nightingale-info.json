@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:42:07+09:00",
+  "updatedAt": "2027-01-01T01:02:07+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -195,7 +195,7 @@
     },
     {
       "date": "2026-12-27",
-      "tag": "公演情報",
+      "tag": "イベント",
       "title": "こうふ亀屋座 PRESENTS FM FUJI エンタメ楽院×MUSiC HUNGRY WINTER JAM MUSIC, COMEDY, WINE & FOOD",
       "comment": "KOTATSU LOUNGE（WINE＆FOOD）は11:00～19:00開催（入場無料）。\n※中野さんのみ出演",
       "url": "https://ticket.fany.lol/search/event?keywords=%E3%81%93%E3%81%86%E3%81%B5%E4%BA%80%E5%B1%8B%E5%BA%A7%20PRESENTS%20FM%20FUJI%20%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1%E6%A5%BD&from=2027-02-20&to=2027-02-20&prefectures=0&genre=0&search_type=form",
@@ -235,13 +235,13 @@
     {
       "date": "2026-12-26",
       "tag": "テレビ",
-      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！ 新春プレッシャーSTUDY 東西対抗戦3時間SP！",
+      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！",
       "comment": "新春プレッシャーSTUDY 東西対抗戦3時間SP！\n※中野さんのみ出演",
       "url": "https://www.tv-asahi.co.jp/qsama/",
-      "media": "テレビ朝日",
       "scheduleDate": "2027-01-04",
       "day": "月",
       "startTime": "19:00",
+      "media": "テレビ朝日",
       "links": [
         {
           "title": "",
@@ -289,10 +289,6 @@
       "startTime": "11:00",
       "place": "雷5656会館 ときわホール",
       "links": [
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=R-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA2027%202%E5%9B%9E%E6%88%A6&from=2027-01-14&to=2027-01-14&prefectures=0&genre=0&search_type=form"
-        },
         {
           "title": "FANYチケット",
           "url": "https://ticket.fany.lol/search/event?keywords=R-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA2027%E3%80%802%E5%9B%9E%E6%88%A6&from=2027%2F01%2F14%28%E6%9C%A8%29&to=2027%2F01%2F14%28%E6%9C%A8%29&prefectures=0&genre=0&search_type=formR-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA2027%202%E5%9B%9E%E6%88%A6"
@@ -349,10 +345,6 @@
         }
       ],
       "links": [
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A0%E3%80%8C%E8%A6%8B&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
-        },
         {
           "title": "FANY Online Ticket",
           "url": "https://online-ticket.yoshimoto.co.jp/products/やさしいズタイpresents-素敵渋谷九景-連夜-タインベーダーを攻略するのは俺達だ-と-超超超-超超超-超超超超超難問王決定戦-超タイ対全員-2-21-19-30"
@@ -1832,14 +1824,14 @@
     {
       "date": "2026-11-15",
       "tag": "テレビ",
-      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！ 新春プレッシャーSTUDY 東西対抗戦3時間SP！",
+      "title": "Qさま!! 日本人が好きな戦国武将ランキングSP",
       "comment": "※中野さんのみ出演",
       "url": "https://www.tv-asahi.co.jp/qsama/next/",
-      "media": "テレビ朝日",
       "scheduleDate": "2026-12-21",
       "day": "月",
       "startTime": "19:00",
-      "endTime": "21:54"
+      "endTime": "21:54",
+      "media": "テレビ朝日"
     },
     {
       "date": "2026-11-15",
@@ -6463,16 +6455,8 @@
       ],
       "links": [
         {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A0%E3%80%8C%E8%A6%8B&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
-        },
-        {
           "title": "FANY Online Ticket",
           "url": "https://online-ticket.yoshimoto.co.jp/products/やさしいズタイpresents-素敵渋谷九景-連夜-タインベーダーを攻略するのは俺達だ-と-超超超-超超超-超超超超超難問王決定戦-超タイ対全員-2-21-19-30"
-        },
-        {
-          "title": "FANYチケット",
-          "url": "https://ticket.fany.lol/search/event?keywords=%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%82%BA%E3%82%BF%E3%82%A4presents%E3%80%8E%E7%B4%A0%E6%95%B5%E6%B8%8B%E8%B0%B7%E4%B9%9D%E6%99%AF%20%E9%80%A3%E5%A4%9C%E3%80%8F%E2%91%A1%E3%80%8C%E3%82%BF&from=2027-02-21&to=2027-02-21&prefectures=0&genre=0&search_type=form"
         }
       ]
     },
