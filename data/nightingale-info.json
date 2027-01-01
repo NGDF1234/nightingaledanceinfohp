@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2027-01-01T17:27:09+09:00",
+  "updatedAt": "2027-01-01T17:48:11+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2027-01-01",
+      "tag": "YouTube",
+      "title": "【頭脳】フットンダ完全攻略法",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=UClflxlAYOs",
+      "channelName": "中野なかるてぃん状態"
+    },
     {
       "date": "2027-01-01",
       "tag": "公演情報",
