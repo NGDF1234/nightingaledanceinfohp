@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T17:48:11+09:00",
+  "updatedAt": "2027-01-01T17:52:24+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
       "date": "2027-01-01",
       "tag": "YouTube",
       "title": "【頭脳】フットンダ完全攻略法",
-      "comment": "",
+      "comment": "【頭脳】フットンダ完全攻略法",
       "url": "https://www.youtube.com/watch?v=UClflxlAYOs",
       "channelName": "中野なかるてぃん状態"
     },
