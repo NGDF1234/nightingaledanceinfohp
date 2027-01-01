@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:52:24+09:00",
+  "updatedAt": "2027-01-01T20:02:21+09:00",
   "channels": [
     {
       "channelName": "ナイチンゲールダンスチャンネル",
@@ -44,6 +44,24 @@
       "uploadDate": "2027-01-01",
       "firstSeenAt": "2027-01-01T17:48:11+09:00",
       "lastStatsUpdatedAt": "2027-01-01T17:48:11+09:00"
+    },
+    {
+      "id": "youtube|jn4f7kYfsJ0",
+      "videoId": "jn4f7kYfsJ0",
+      "kind": "video",
+      "channelName": "ナイチンゲールダンスチャンネル",
+      "channelType": "combo_official",
+      "channelUrl": "https://www.youtube.com/@nightingaledance",
+      "channelId": "UCK_5obaQBnlzrRnVN7G6yrA",
+      "title": "【ギリ飯】2026ラスト！12月の仕事量発表！【リアル】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=jn4f7kYfsJ0",
+      "viewCount": 1,
+      "durationSeconds": 1051,
+      "duration": "17:31",
+      "uploadDate": "2027-01-01",
+      "firstSeenAt": "2027-01-01T20:02:21+09:00",
+      "lastStatsUpdatedAt": "2027-01-01T20:02:21+09:00"
     },
     {
       "id": "youtube|MPKPk3uM4To",

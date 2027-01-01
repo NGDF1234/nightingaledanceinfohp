@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2027-01-01T19:02:17+09:00",
+  "updatedAt": "2027-01-01T20:02:21+09:00",
   "newsNotificationsEnabled": false,
   "news": [
+    {
+      "date": "2027-01-01",
+      "tag": "YouTube",
+      "title": "【ギリ飯】2026ラスト！12月の仕事量発表！【リアル】",
+      "comment": "",
+      "url": "https://www.youtube.com/watch?v=jn4f7kYfsJ0",
+      "channelName": "ナイチンゲールダンスチャンネル"
+    },
     {
       "date": "2027-01-01",
       "tag": "Instagram",
