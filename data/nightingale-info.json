@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:02:14+09:00",
+  "updatedAt": "2027-01-02T01:02:16+09:00",
   "newsNotificationsEnabled": false,
   "news": [
     {
@@ -254,7 +254,7 @@
     },
     {
       "date": "2026-12-27",
-      "tag": "公演情報",
+      "tag": "イベント",
       "title": "こうふ亀屋座 PRESENTS FM FUJI エンタメ楽院×MUSiC HUNGRY WINTER JAM MUSIC, COMEDY, WINE & FOOD",
       "comment": "KOTATSU LOUNGE（WINE＆FOOD）は11:00～19:00開催（入場無料）。\n※中野さんのみ出演",
       "url": "https://ticket.fany.lol/search/event?keywords=%E3%81%93%E3%81%86%E3%81%B5%E4%BA%80%E5%B1%8B%E5%BA%A7%20PRESENTS%20FM%20FUJI%20%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1%E6%A5%BD&from=2027-02-20&to=2027-02-20&prefectures=0&genre=0&search_type=form",
@@ -294,13 +294,13 @@
     {
       "date": "2026-12-26",
       "tag": "テレビ",
-      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！ 新春プレッシャーSTUDY 東西対抗戦3時間SP！",
+      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！",
       "comment": "新春プレッシャーSTUDY 東西対抗戦3時間SP！\n※中野さんのみ出演",
       "url": "https://www.tv-asahi.co.jp/qsama/",
-      "media": "テレビ朝日",
       "scheduleDate": "2027-01-04",
       "day": "月",
       "startTime": "19:00",
+      "media": "テレビ朝日",
       "links": [
         {
           "title": "",
@@ -1883,14 +1883,14 @@
     {
       "date": "2026-11-15",
       "tag": "テレビ",
-      "title": "新春プレッシャーSTUDY 東西対抗戦3時間SP！ 新春プレッシャーSTUDY 東西対抗戦3時間SP！",
+      "title": "Qさま!! 日本人が好きな戦国武将ランキングSP",
       "comment": "※中野さんのみ出演",
       "url": "https://www.tv-asahi.co.jp/qsama/next/",
-      "media": "テレビ朝日",
       "scheduleDate": "2026-12-21",
       "day": "月",
       "startTime": "19:00",
-      "endTime": "21:54"
+      "endTime": "21:54",
+      "media": "テレビ朝日"
     },
     {
       "date": "2026-11-15",
